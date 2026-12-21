@@ -1,0 +1,12 @@
+{
+  "name": "graphbridge-ui",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.js"
+  },
+  "devDependencies": {"typescript": "6.0.3"}
+}

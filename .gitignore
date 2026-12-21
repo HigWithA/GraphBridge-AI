@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# GraphBridge local environment, data and generated outputs
+.idea/
+.DS_Store
+.local/
+node_modules/
+frontend/dist/
+.env.*
+!.env.example
+data/raw/
+data/processed/
+results/runs/
+*.gguf
+*.safetensors
+*.faiss
+
+paper/*.doc*
+paper/*.pdf
