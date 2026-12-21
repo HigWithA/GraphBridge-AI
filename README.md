@@ -6,7 +6,13 @@ Multi-Hop Retrieval-Augmented Reasoning and Hallucination Mitigation for Low-Res
 
 研究问题是，当孟加拉语问题所需的证据分散在不同语言的文档中时，图搜索与证据校验能否在保持作答覆盖率的同时减少无依据的回答？
 
-当前版本 v0.1.0 提供本地环境检查页、FastAPI 接口、模型探测和自动测试。问答、检索和图搜索尚在规划中。详见[研究设计](docs/research.md)和[开发计划](docs/roadmap.md)。
+当前版本 v0.2.0 提供本地环境检查页、FastAPI 接口、模型探测和自动测试。问答、检索和图搜索尚在规划中。详见[研究设计](docs/research.md)和[开发计划](docs/roadmap.md)。
+
+## 数据准备
+
+运行 `./scripts/data.sh` 生成 700 道基于真实地名的模板题、3683 条地理事实，以及独立的 XQuAD 英文对照集。缓存已齐时可加 `--offline`。详见[数据说明](docs/dataset.md)和[目录约定](data/README.md)。
+
+![地理题可答与拒答分布](results/data_statistics/distribution.svg)
 
 ## 本机运行
 

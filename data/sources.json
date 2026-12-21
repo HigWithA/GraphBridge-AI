@@ -1,0 +1,18 @@
+{
+  "districts.json": {
+    "url": "https://raw.githubusercontent.com/nuhil/bangladesh-geocode/c4b950b5cd2a65d42d75b12f7fad459e12777df6/districts/districts.json",
+    "sha256": "966edc85af81d49bf3caf8bcde6b33949341fbe87de26693a8b8a2b0006cc4b8"
+  },
+  "unions.json": {
+    "url": "https://raw.githubusercontent.com/nuhil/bangladesh-geocode/c4b950b5cd2a65d42d75b12f7fad459e12777df6/unions/unions.json",
+    "sha256": "41191d2b769da4abf46be907856a06070d9d03fb2eacb115010097cd83a090fe"
+  },
+  "upazilas.json": {
+    "url": "https://raw.githubusercontent.com/nuhil/bangladesh-geocode/c4b950b5cd2a65d42d75b12f7fad459e12777df6/upazilas/upazilas.json",
+    "sha256": "7bccde18587528475bdc4b2c3c87ec9432e135283eb1de3a67611eb82b4fb1b6"
+  },
+  "xquad.en.json": {
+    "url": "https://raw.githubusercontent.com/google-deepmind/xquad/7d30520c717524000f0d9d2f9c10a069acd9d285/xquad.en.json",
+    "sha256": "e4c57d1c9143aaa1c5d265ba5987a65f4e69528d2a98f29d6e75019b10344f29"
+  }
+}

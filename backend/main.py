@@ -7,7 +7,7 @@ from fastapi.staticfiles import StaticFiles
 from src.generation import ollama
 
 UI = Path(__file__).resolve().parents[1] / "frontend"
-app = FastAPI(title="GraphBridge AI", version="0.1.0")
+app = FastAPI(title="GraphBridge AI", version="0.2.0")
 
 
 @app.get("/api/health")

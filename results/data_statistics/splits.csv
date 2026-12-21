@@ -1,0 +1,4 @@
+split,total,bn,en,answerable,reject,one_hop,two_hop
+train,200,160,40,170,30,80,120
+dev,100,80,20,85,15,40,60
+test,400,320,80,340,60,160,240

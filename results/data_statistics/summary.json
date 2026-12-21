@@ -1,0 +1,90 @@
+{
+  "document_characters": {
+    "max": 62,
+    "mean": 40.6,
+    "min": 30
+  },
+  "geo_documents": 3683,
+  "groups": {
+    "dev": {
+      "case": {
+        "broken": 5,
+        "conflict": 5,
+        "missing": 5,
+        "normal": 80,
+        "similar": 5
+      },
+      "language": {
+        "bn": 80,
+        "en": 20
+      },
+      "question_characters": {
+        "max": 57,
+        "mean": 40.51,
+        "min": 33
+      },
+      "task": {
+        "bn_single": 20,
+        "cross_multi": 20,
+        "cross_single": 20,
+        "en_multi": 20,
+        "robust": 20
+      }
+    },
+    "test": {
+      "case": {
+        "broken": 20,
+        "conflict": 20,
+        "missing": 20,
+        "normal": 320,
+        "similar": 20
+      },
+      "language": {
+        "bn": 320,
+        "en": 80
+      },
+      "question_characters": {
+        "max": 60,
+        "mean": 39.91,
+        "min": 31
+      },
+      "task": {
+        "bn_single": 80,
+        "cross_multi": 80,
+        "cross_single": 80,
+        "en_multi": 80,
+        "robust": 80
+      }
+    },
+    "train": {
+      "case": {
+        "broken": 10,
+        "conflict": 10,
+        "missing": 10,
+        "normal": 160,
+        "similar": 10
+      },
+      "language": {
+        "bn": 160,
+        "en": 40
+      },
+      "question_characters": {
+        "max": 59,
+        "mean": 40.42,
+        "min": 32
+      },
+      "task": {
+        "bn_single": 40,
+        "cross_multi": 40,
+        "cross_single": 40,
+        "en_multi": 40,
+        "robust": 40
+      }
+    }
+  },
+  "xquad": {
+    "passages": 240,
+    "questions": 1190,
+    "unique_questions": 1187
+  }
+}

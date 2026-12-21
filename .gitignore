@@ -239,3 +239,6 @@ results/runs/
 
 paper/*.doc*
 paper/*.pdf
+
+data/corpus/
+data/pilot/
