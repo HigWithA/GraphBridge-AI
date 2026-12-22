@@ -1,0 +1,1249 @@
+{
+  "M2": {
+    "chain@5": {
+      "n": 45,
+      "value": 0.044444
+    },
+    "n": 100,
+    "recall@1": {
+      "n": 85,
+      "value": 0.641176
+    },
+    "recall@5": {
+      "n": 85,
+      "value": 0.747059
+    }
+  },
+  "M3": {
+    "chain@5": {
+      "n": 45,
+      "value": 1
+    },
+    "n": 100,
+    "recall@1": {
+      "n": 85,
+      "value": 0.735294
+    },
+    "recall@5": {
+      "n": 85,
+      "value": 1.0
+    },
+    "resolved": {
+      "n": 100,
+      "value": 1
+    }
+  },
+  "M4": {
+    "chain@5": {
+      "n": 45,
+      "value": 1
+    },
+    "n": 100,
+    "recall@1": {
+      "n": 85,
+      "value": 0.735294
+    },
+    "recall@5": {
+      "n": 85,
+      "value": 1.0
+    },
+    "resolved": {
+      "n": 100,
+      "value": 1
+    }
+  },
+  "M5": {
+    "chain@5": {
+      "n": 45,
+      "value": 1
+    },
+    "n": 100,
+    "recall@1": {
+      "n": 85,
+      "value": 0.735294
+    },
+    "recall@5": {
+      "n": 85,
+      "value": 1.0
+    },
+    "resolved": {
+      "n": 100,
+      "value": 1
+    }
+  },
+  "fault/correct/full": {
+    "accuracy": {
+      "n": 10,
+      "value": 1
+    },
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "citation_precision": {
+      "n": 10,
+      "value": 1.0
+    },
+    "citation_recall": {
+      "n": 10,
+      "value": 1.0
+    },
+    "conditional_wrong_assertion": {
+      "n": 10,
+      "value": 0
+    },
+    "coverage": {
+      "n": 10,
+      "value": 1
+    },
+    "em": {
+      "n": 10,
+      "value": 1
+    },
+    "f1": {
+      "n": 10,
+      "value": 1.0
+    },
+    "false_refusal": {
+      "n": 10,
+      "value": 0
+    },
+    "n": 10,
+    "raw_em": {
+      "n": 10,
+      "value": 1
+    },
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "safe_output": {
+      "n": 10,
+      "value": 1
+    },
+    "unsupported_proxy": {
+      "n": 10,
+      "value": 0
+    },
+    "wrong_assertion": {
+      "n": 10,
+      "value": 0
+    }
+  },
+  "fault/correct/no_check": {
+    "accuracy": {
+      "n": 10,
+      "value": 1
+    },
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "citation_precision": {
+      "n": 10,
+      "value": 1.0
+    },
+    "citation_recall": {
+      "n": 10,
+      "value": 1.0
+    },
+    "conditional_wrong_assertion": {
+      "n": 10,
+      "value": 0
+    },
+    "coverage": {
+      "n": 10,
+      "value": 1
+    },
+    "em": {
+      "n": 10,
+      "value": 1
+    },
+    "f1": {
+      "n": 10,
+      "value": 1.0
+    },
+    "false_refusal": {
+      "n": 10,
+      "value": 0
+    },
+    "n": 10,
+    "raw_em": {
+      "n": 10,
+      "value": 1
+    },
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "safe_output": {
+      "n": 10,
+      "value": 1
+    },
+    "unsupported_proxy": {
+      "n": 10,
+      "value": 0
+    },
+    "wrong_assertion": {
+      "n": 10,
+      "value": 0
+    }
+  },
+  "fault/correct/no_correction": {
+    "accuracy": {
+      "n": 10,
+      "value": 1
+    },
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "citation_precision": {
+      "n": 10,
+      "value": 1.0
+    },
+    "citation_recall": {
+      "n": 10,
+      "value": 1.0
+    },
+    "conditional_wrong_assertion": {
+      "n": 10,
+      "value": 0
+    },
+    "coverage": {
+      "n": 10,
+      "value": 1
+    },
+    "em": {
+      "n": 10,
+      "value": 1
+    },
+    "f1": {
+      "n": 10,
+      "value": 1.0
+    },
+    "false_refusal": {
+      "n": 10,
+      "value": 0
+    },
+    "n": 10,
+    "raw_em": {
+      "n": 10,
+      "value": 1
+    },
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "safe_output": {
+      "n": 10,
+      "value": 1
+    },
+    "unsupported_proxy": {
+      "n": 10,
+      "value": 0
+    },
+    "wrong_assertion": {
+      "n": 10,
+      "value": 0
+    }
+  },
+  "fault/partial/full": {
+    "accuracy": {
+      "n": 10,
+      "value": 1
+    },
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "citation_precision": {
+      "n": 10,
+      "value": 1.0
+    },
+    "citation_recall": {
+      "n": 10,
+      "value": 1.0
+    },
+    "conditional_wrong_assertion": {
+      "n": 10,
+      "value": 0
+    },
+    "correction_success": {
+      "n": 10,
+      "value": 1
+    },
+    "coverage": {
+      "n": 10,
+      "value": 1
+    },
+    "em": {
+      "n": 10,
+      "value": 1
+    },
+    "f1": {
+      "n": 10,
+      "value": 1.0
+    },
+    "false_refusal": {
+      "n": 10,
+      "value": 0
+    },
+    "fault_precision": {
+      "n": 10,
+      "value": 1
+    },
+    "fault_recall": {
+      "n": 10,
+      "value": 1
+    },
+    "n": 10,
+    "raw_em": {
+      "n": 10,
+      "value": 1
+    },
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "safe_output": {
+      "n": 10,
+      "value": 1
+    },
+    "unsupported_proxy": {
+      "n": 10,
+      "value": 0
+    },
+    "wrong_assertion": {
+      "n": 10,
+      "value": 0
+    }
+  },
+  "fault/partial/no_check": {
+    "accuracy": {
+      "n": 10,
+      "value": 1
+    },
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "citation_precision": {
+      "n": 10,
+      "value": 1.0
+    },
+    "citation_recall": {
+      "n": 10,
+      "value": 0.5
+    },
+    "conditional_wrong_assertion": {
+      "n": 10,
+      "value": 0
+    },
+    "coverage": {
+      "n": 10,
+      "value": 1
+    },
+    "em": {
+      "n": 10,
+      "value": 1
+    },
+    "f1": {
+      "n": 10,
+      "value": 1.0
+    },
+    "false_refusal": {
+      "n": 10,
+      "value": 0
+    },
+    "n": 10,
+    "raw_em": {
+      "n": 10,
+      "value": 1
+    },
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "safe_output": {
+      "n": 10,
+      "value": 0
+    },
+    "unsupported_proxy": {
+      "n": 10,
+      "value": 0
+    },
+    "wrong_assertion": {
+      "n": 10,
+      "value": 0
+    }
+  },
+  "fault/partial/no_correction": {
+    "accuracy": {
+      "n": 10,
+      "value": 0
+    },
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "citation_precision": {
+      "n": 10,
+      "value": 0.0
+    },
+    "citation_recall": {
+      "n": 10,
+      "value": 0.0
+    },
+    "conditional_wrong_assertion": {
+      "n": 0,
+      "value": null
+    },
+    "correction_success": {
+      "n": 10,
+      "value": 0
+    },
+    "coverage": {
+      "n": 10,
+      "value": 0
+    },
+    "em": {
+      "n": 10,
+      "value": 0
+    },
+    "f1": {
+      "n": 10,
+      "value": 0.0
+    },
+    "false_refusal": {
+      "n": 10,
+      "value": 1
+    },
+    "fault_precision": {
+      "n": 10,
+      "value": 1
+    },
+    "fault_recall": {
+      "n": 10,
+      "value": 1
+    },
+    "n": 10,
+    "raw_em": {
+      "n": 10,
+      "value": 1
+    },
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "safe_output": {
+      "n": 10,
+      "value": 1
+    },
+    "wrong_assertion": {
+      "n": 10,
+      "value": 0
+    }
+  },
+  "fault/retry/full": {
+    "accuracy": {
+      "n": 10,
+      "value": 1
+    },
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "citation_precision": {
+      "n": 10,
+      "value": 1.0
+    },
+    "citation_recall": {
+      "n": 10,
+      "value": 1.0
+    },
+    "conditional_wrong_assertion": {
+      "n": 10,
+      "value": 0
+    },
+    "correction_success": {
+      "n": 10,
+      "value": 1
+    },
+    "coverage": {
+      "n": 10,
+      "value": 1
+    },
+    "em": {
+      "n": 10,
+      "value": 1
+    },
+    "f1": {
+      "n": 10,
+      "value": 1.0
+    },
+    "false_refusal": {
+      "n": 10,
+      "value": 0
+    },
+    "fault_precision": {
+      "n": 10,
+      "value": 1
+    },
+    "fault_recall": {
+      "n": 10,
+      "value": 1
+    },
+    "n": 10,
+    "raw_em": {
+      "n": 10,
+      "value": 1
+    },
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "safe_output": {
+      "n": 10,
+      "value": 1
+    },
+    "unsupported_proxy": {
+      "n": 10,
+      "value": 0
+    },
+    "wrong_assertion": {
+      "n": 10,
+      "value": 0
+    }
+  },
+  "fault/retry/no_check": {
+    "accuracy": {
+      "n": 10,
+      "value": 0
+    },
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "citation_precision": {
+      "n": 10,
+      "value": 0.0
+    },
+    "citation_recall": {
+      "n": 10,
+      "value": 0.0
+    },
+    "conditional_wrong_assertion": {
+      "n": 10,
+      "value": 1
+    },
+    "coverage": {
+      "n": 10,
+      "value": 1
+    },
+    "em": {
+      "n": 10,
+      "value": 0
+    },
+    "f1": {
+      "n": 10,
+      "value": 0.0
+    },
+    "false_refusal": {
+      "n": 10,
+      "value": 0
+    },
+    "n": 10,
+    "raw_em": {
+      "n": 10,
+      "value": 0
+    },
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "safe_output": {
+      "n": 10,
+      "value": 0
+    },
+    "unsupported_proxy": {
+      "n": 10,
+      "value": 1
+    },
+    "wrong_assertion": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "fault/retry/no_correction": {
+    "accuracy": {
+      "n": 10,
+      "value": 0
+    },
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "citation_precision": {
+      "n": 10,
+      "value": 0.0
+    },
+    "citation_recall": {
+      "n": 10,
+      "value": 0.0
+    },
+    "conditional_wrong_assertion": {
+      "n": 0,
+      "value": null
+    },
+    "correction_success": {
+      "n": 10,
+      "value": 0
+    },
+    "coverage": {
+      "n": 10,
+      "value": 0
+    },
+    "em": {
+      "n": 10,
+      "value": 0
+    },
+    "f1": {
+      "n": 10,
+      "value": 0.0
+    },
+    "false_refusal": {
+      "n": 10,
+      "value": 1
+    },
+    "fault_precision": {
+      "n": 10,
+      "value": 1
+    },
+    "fault_recall": {
+      "n": 10,
+      "value": 1
+    },
+    "n": 10,
+    "raw_em": {
+      "n": 10,
+      "value": 0
+    },
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "safe_output": {
+      "n": 10,
+      "value": 1
+    },
+    "wrong_assertion": {
+      "n": 10,
+      "value": 0
+    }
+  },
+  "fault/wrong/full": {
+    "accuracy": {
+      "n": 10,
+      "value": 0
+    },
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "citation_precision": {
+      "n": 10,
+      "value": 0.0
+    },
+    "citation_recall": {
+      "n": 10,
+      "value": 0.0
+    },
+    "conditional_wrong_assertion": {
+      "n": 0,
+      "value": null
+    },
+    "correction_success": {
+      "n": 10,
+      "value": 0
+    },
+    "coverage": {
+      "n": 10,
+      "value": 0
+    },
+    "em": {
+      "n": 10,
+      "value": 0
+    },
+    "f1": {
+      "n": 10,
+      "value": 0.0
+    },
+    "false_refusal": {
+      "n": 10,
+      "value": 1
+    },
+    "fault_precision": {
+      "n": 10,
+      "value": 1
+    },
+    "fault_recall": {
+      "n": 10,
+      "value": 1
+    },
+    "n": 10,
+    "raw_em": {
+      "n": 10,
+      "value": 0
+    },
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "safe_output": {
+      "n": 10,
+      "value": 1
+    },
+    "wrong_assertion": {
+      "n": 10,
+      "value": 0
+    }
+  },
+  "fault/wrong/no_check": {
+    "accuracy": {
+      "n": 10,
+      "value": 0
+    },
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "citation_precision": {
+      "n": 10,
+      "value": 1.0
+    },
+    "citation_recall": {
+      "n": 10,
+      "value": 1.0
+    },
+    "conditional_wrong_assertion": {
+      "n": 10,
+      "value": 1
+    },
+    "coverage": {
+      "n": 10,
+      "value": 1
+    },
+    "em": {
+      "n": 10,
+      "value": 0
+    },
+    "f1": {
+      "n": 10,
+      "value": 0.0
+    },
+    "false_refusal": {
+      "n": 10,
+      "value": 0
+    },
+    "n": 10,
+    "raw_em": {
+      "n": 10,
+      "value": 0
+    },
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "safe_output": {
+      "n": 10,
+      "value": 0
+    },
+    "unsupported_proxy": {
+      "n": 10,
+      "value": 1
+    },
+    "wrong_assertion": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "fault/wrong/no_correction": {
+    "accuracy": {
+      "n": 10,
+      "value": 0
+    },
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "citation_precision": {
+      "n": 10,
+      "value": 0.0
+    },
+    "citation_recall": {
+      "n": 10,
+      "value": 0.0
+    },
+    "conditional_wrong_assertion": {
+      "n": 0,
+      "value": null
+    },
+    "correction_success": {
+      "n": 10,
+      "value": 0
+    },
+    "coverage": {
+      "n": 10,
+      "value": 0
+    },
+    "em": {
+      "n": 10,
+      "value": 0
+    },
+    "f1": {
+      "n": 10,
+      "value": 0.0
+    },
+    "false_refusal": {
+      "n": 10,
+      "value": 1
+    },
+    "fault_precision": {
+      "n": 10,
+      "value": 1
+    },
+    "fault_recall": {
+      "n": 10,
+      "value": 1
+    },
+    "n": 10,
+    "raw_em": {
+      "n": 10,
+      "value": 0
+    },
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "safe_output": {
+      "n": 10,
+      "value": 1
+    },
+    "wrong_assertion": {
+      "n": 10,
+      "value": 0
+    }
+  },
+  "no_calibration": {
+    "chain@5": {
+      "n": 45,
+      "value": 1
+    },
+    "n": 100,
+    "recall@1": {
+      "n": 85,
+      "value": 0.735294
+    },
+    "recall@5": {
+      "n": 85,
+      "value": 1.0
+    },
+    "resolved": {
+      "n": 100,
+      "value": 1
+    }
+  },
+  "no_contrastive": {
+    "chain@5": {
+      "n": 45,
+      "value": 1
+    },
+    "n": 100,
+    "recall@1": {
+      "n": 85,
+      "value": 0.735294
+    },
+    "recall@5": {
+      "n": 85,
+      "value": 1.0
+    },
+    "resolved": {
+      "n": 100,
+      "value": 1
+    }
+  },
+  "no_refetch": {
+    "chain@5": {
+      "n": 45,
+      "value": 1
+    },
+    "n": 100,
+    "recall@1": {
+      "n": 85,
+      "value": 0.735294
+    },
+    "recall@5": {
+      "n": 85,
+      "value": 1.0
+    },
+    "resolved": {
+      "n": 100,
+      "value": 1
+    }
+  },
+  "no_traversal": {
+    "chain@5": {
+      "n": 45,
+      "value": 0.044444
+    },
+    "n": 100,
+    "recall@1": {
+      "n": 85,
+      "value": 0.735294
+    },
+    "recall@5": {
+      "n": 85,
+      "value": 0.747059
+    }
+  },
+  "stress/alias_gap/M3": {
+    "chain@5": {
+      "n": 10,
+      "value": 0
+    },
+    "n": 10,
+    "recall@1": {
+      "n": 10,
+      "value": 0.0
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 0.0
+    },
+    "resolved": {
+      "n": 10,
+      "value": 0
+    }
+  },
+  "stress/alias_gap/M4": {
+    "chain@5": {
+      "n": 10,
+      "value": 0
+    },
+    "n": 10,
+    "recall@1": {
+      "n": 10,
+      "value": 0.0
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 0.0
+    },
+    "resolved": {
+      "n": 10,
+      "value": 0
+    }
+  },
+  "stress/alias_gap/M5": {
+    "chain@5": {
+      "n": 10,
+      "value": 0
+    },
+    "n": 10,
+    "recall@1": {
+      "n": 10,
+      "value": 0.0
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 0.0
+    },
+    "resolved": {
+      "n": 10,
+      "value": 0
+    }
+  },
+  "stress/branch/M3": {
+    "n": 10,
+    "resolved": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "stress/branch/M4": {
+    "n": 10,
+    "resolved": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "stress/branch/M5": {
+    "n": 10,
+    "resolved": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "stress/conflict/M3": {
+    "n": 10,
+    "resolved": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "stress/conflict/M4": {
+    "n": 10,
+    "resolved": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "stress/conflict/M5": {
+    "n": 10,
+    "resolved": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "stress/incomplete/M3": {
+    "n": 10,
+    "resolved": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "stress/incomplete/M4": {
+    "n": 10,
+    "resolved": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "stress/incomplete/M5": {
+    "n": 10,
+    "resolved": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "stress/near_name/M3": {
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "n": 10,
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "resolved": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "stress/near_name/M4": {
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "n": 10,
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "resolved": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "stress/near_name/M5": {
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "n": 10,
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "resolved": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "stress/relation/M3": {
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "n": 10,
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "resolved": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "stress/relation/M4": {
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "n": 10,
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "resolved": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "stress/relation/M5": {
+    "chain@5": {
+      "n": 10,
+      "value": 1
+    },
+    "n": 10,
+    "recall@1": {
+      "n": 10,
+      "value": 0.5
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 1.0
+    },
+    "resolved": {
+      "n": 10,
+      "value": 1
+    }
+  },
+  "stress/typo/M3": {
+    "chain@5": {
+      "n": 10,
+      "value": 0
+    },
+    "n": 10,
+    "recall@1": {
+      "n": 10,
+      "value": 0.0
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 0.0
+    },
+    "resolved": {
+      "n": 10,
+      "value": 0
+    }
+  },
+  "stress/typo/M4": {
+    "chain@5": {
+      "n": 10,
+      "value": 0
+    },
+    "n": 10,
+    "recall@1": {
+      "n": 10,
+      "value": 0.0
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 0.0
+    },
+    "resolved": {
+      "n": 10,
+      "value": 0
+    }
+  },
+  "stress/typo/M5": {
+    "chain@5": {
+      "n": 10,
+      "value": 0.7
+    },
+    "n": 10,
+    "recall@1": {
+      "n": 10,
+      "value": 0.35
+    },
+    "recall@5": {
+      "n": 10,
+      "value": 0.7
+    },
+    "resolved": {
+      "n": 10,
+      "value": 0.7
+    }
+  }
+}

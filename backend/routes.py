@@ -16,7 +16,7 @@ ERRORS = (httpx.HTTPError, OSError, RuntimeError, ValueError, ImportError, KeyEr
 class Request(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True, extra="forbid")
     question: str = Field(min_length=1, max_length=1500)
-    mode: Literal["M0", "M1", "M2", "M3"] = "M2"
+    mode: Literal["M0", "M1", "M2", "M3", "M4", "M5"] = "M2"
     corpus: Literal["geo", "xquad"] = "geo"
     k: int = Field(5, ge=1, le=10)
     encoder: Literal["concept", "e5"] = "concept"
@@ -26,8 +26,8 @@ class Request(BaseModel):
 
     @model_validator(mode="after")
     def check_graph(self):
-        if self.mode == "M3" and self.corpus != "geo":
-            raise ValueError("M3 requires the geo corpus")
+        if self.mode in ("M3","M4","M5") and self.corpus != "geo":
+            raise ValueError("Graph search requires the geo corpus")
         return self
 
 

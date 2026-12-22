@@ -4,7 +4,7 @@ from src.pipeline import events
 if __name__ == "__main__":
     cli = argparse.ArgumentParser()
     cli.add_argument("question", nargs="?")
-    cli.add_argument("--mode", choices=["M0","M1","M2","M3"], default="M2")
+    cli.add_argument("--mode", choices=["M0","M1","M2","M3","M4","M5"], default="M2")
     cli.add_argument("--corpus", choices=["geo","xquad"], default="geo")
     cli.add_argument("--encoder", choices=["concept","e5"], default="concept")
     cli.add_argument("--retrieve-only", action="store_true")
@@ -23,6 +23,8 @@ if __name__ == "__main__":
                     print(graph["algorithm"], graph["status"], "expanded:", graph["expanded"])
                     for path in graph["paths"]:
                         print(" → ".join(n["name"] for n in path["nodes"]))
+                    if graph.get("effective_question", q) != q:
+                        print("Interpreted as:",graph["effective_question"])
                 for i, d in enumerate(x["retrieval"]["evidence"], 1):
                     print(f"[{i}] {d['text']}")
             if "token" in x:
@@ -30,6 +32,8 @@ if __name__ == "__main__":
             if "result" in x:
                 if x["result"].get("model") is None:
                     print(x["result"]["answer"], end="")
+                if "verification" in x["result"]:
+                    print(" | verification:",x["result"]["verification"]["reason"],end="")
                 print(f"\n{x['result']['elapsed_s']:.2f}s")
         if single:
             break

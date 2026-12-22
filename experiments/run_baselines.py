@@ -11,7 +11,7 @@ from src.pipeline import retriever, run
 from src.retrieval.dataset import DATA, public_input, read
 
 
-def experiment(split="pilot", retrieve_only=False, encoder="concept", limit=None, aliases=True, include_graph=False):
+def experiment(split="pilot", retrieve_only=False, encoder="concept", limit=None, aliases=True, include_graph=False, all_modes=False):
     if split not in ("pilot", "dev"):
         raise ValueError("use pilot or dev")
     if limit is not None and limit < 1:
@@ -19,7 +19,9 @@ def experiment(split="pilot", retrieve_only=False, encoder="concept", limit=None
     path = DATA / ("pilot/processed/train.jsonl" if split == "pilot" else "processed/dev.jsonl")
     rows = read(path)[:limit]
     modes = ["M1", "M2"] if retrieve_only else ["M0", "M1", "M2"]
-    if include_graph:
+    if all_modes:
+        modes.extend(["M3","M4","M5"])
+    elif include_graph:
         modes.append("M3")
     folder = DATA.parent / "results/runs" / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     folder.mkdir(parents=True)
@@ -59,5 +61,6 @@ if __name__ == "__main__":
     cli.add_argument("--retrieve-only", action="store_true")
     cli.add_argument("--no-aliases", dest="aliases", action="store_false")
     cli.add_argument("--limit", type=int)
+    cli.add_argument("--all-modes", action="store_true")
     cli.add_argument("--include-graph", action="store_true")
     experiment(**vars(cli.parse_args()))

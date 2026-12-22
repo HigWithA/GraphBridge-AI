@@ -27,6 +27,31 @@ def evaluate(q, result):
             scores["correct_refusal"] = int(not answered)
         scores.update(accuracy=int(correct if q["answerable"] else not answered),
                       coverage=int(answered), wrong_assertion=int(answered and not correct))
+        if q["answerable"]:
+            scores["false_refusal"] = int(not answered)
+        if "raw" in result:
+            import re
+            raw_text = re.sub(r"\[\d+\]", "", result["raw"])
+            if q["answerable"]:
+                scores["raw_em"] = int(any(tokens(raw_text)==tokens(a) for a in q["answers"]))
+        if "elapsed_s" in result and result.get("model") != "scripted-fault":
+            scores["latency_s"] = result["elapsed_s"]
+        if gold and result["mode"] != "M0" and "citations" in result:
+            cited = set(result["citations"])
+            total = len(cited) + len(result.get("invalid_citations",[]))
+            scores["citation_precision"] = len(cited & gold)/max(1,total)
+            scores["citation_recall"] = len(cited & gold)/len(gold)
+        if result.get("history"):
+            draft = result["history"][0]
+            predicted = not draft["verification"]["verified"]
+            suffix = ["district" if q["hop_count"]==2 else "upazila"]
+            fault = (not any(tokens(draft["answer"]) in (tokens(x),tokens(x)+suffix) for x in q["answers"])
+                     or set(draft["citations"]) != gold or bool(draft["invalid_citations"]))
+            if predicted:
+                scores["fault_precision"] = int(fault)
+            if fault:
+                scores["fault_recall"] = int(predicted)
+                scores["correction_success"] = int(correct and set(result["citations"])==gold)
         if answered:
             scores["conditional_wrong_assertion"] = int(not correct)
             if result["mode"] != "M0":

@@ -6,7 +6,17 @@ Multi-Hop Retrieval-Augmented Reasoning and Hallucination Mitigation for Low-Res
 
 研究问题是，当孟加拉语问题所需的证据分散在不同语言的文档中时，图搜索与证据校验能否在保持作答覆盖率的同时减少无依据的回答？
 
-当前版本 v0.4.0 提供本地环境检查页、FastAPI 接口、模型探测和自动测试。支持闭卷、单语检索和跨语言混合检索三种问答模式。M3 现支持行政区划知识图谱与多跳路径搜索。详见[研究设计](docs/research.md)和[开发计划](docs/roadmap.md)。
+当前版本 v0.5.0 提供本地环境检查页、FastAPI 接口、模型探测和自动测试。支持闭卷、单语检索和跨语言混合检索三种问答模式。M3 现支持行政区划知识图谱与多跳路径搜索。详见[研究设计](docs/research.md)和[开发计划](docs/roadmap.md)。
+
+## M4 学习排序与 M5 证据校验
+
+使用 Geo 数据与随仓库提供的权重。启动 Ollama 后运行以下示例，添加 --retrieve-only 可单独查看检索路径。
+
+```sh
+.venv/bin/python -m scripts.chat 'Which district does Baramchal Union belong to?' --mode M5
+```
+
+[训练、校验机制、压力测试与实验边界](docs/methodology.md)
 
 ## M3 多跳检索
 

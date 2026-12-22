@@ -1,0 +1,78 @@
+{
+  "protocol": "4 pilot items, direct CPU Gemma 4 E4B, 8 new tokens, line breaks flattened",
+  "stats": {
+    "n": 4,
+    "accuracy": {
+      "value": 1,
+      "n": 4
+    },
+    "chain@5": {
+      "value": 1,
+      "n": 2
+    },
+    "citation_precision": {
+      "value": 1.0,
+      "n": 4
+    },
+    "citation_recall": {
+      "value": 1.0,
+      "n": 4
+    },
+    "conditional_wrong_assertion": {
+      "value": 0,
+      "n": 4
+    },
+    "correction_success": {
+      "value": 1,
+      "n": 3
+    },
+    "coverage": {
+      "value": 1,
+      "n": 4
+    },
+    "em": {
+      "value": 1,
+      "n": 4
+    },
+    "f1": {
+      "value": 1.0,
+      "n": 4
+    },
+    "false_refusal": {
+      "value": 0,
+      "n": 4
+    },
+    "fault_precision": {
+      "value": 1,
+      "n": 3
+    },
+    "fault_recall": {
+      "value": 1,
+      "n": 3
+    },
+    "latency_s": {
+      "value": 12.05743,
+      "n": 4
+    },
+    "raw_em": {
+      "value": 0.25,
+      "n": 4
+    },
+    "recall@1": {
+      "value": 0.75,
+      "n": 4
+    },
+    "recall@5": {
+      "value": 1.0,
+      "n": 4
+    },
+    "unsupported_proxy": {
+      "value": 0,
+      "n": 4
+    },
+    "wrong_assertion": {
+      "value": 0,
+      "n": 4
+    }
+  }
+}

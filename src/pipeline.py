@@ -3,6 +3,8 @@ from time import perf_counter
 from functools import lru_cache
 
 from src.graph.search import retrieve
+from src.retrieval.reranker import ranked_search
+from src.verification.correction import verify_answer
 from src.generation.ollama import OllamaClient
 from src.generation.prompts import prompt
 from src.retrieval.hybrid import Retriever
@@ -25,13 +27,19 @@ def parse(raw, hits):
 
 
 def events(question, mode="M2", k=5, corpus="geo", encoder="concept", aliases=True,
-           client=None, docs=None, retrieve_only=False, algorithm="astar", budget=32):
+           client=None, docs=None, retrieve_only=False, algorithm="astar", budget=32,
+           calibration=True, contrastive=True, correction=True, verification=True):
     start = perf_counter()
     graph = None
-    if mode == "M3":
+    if mode in ("M3","M4","M5"):
         if corpus != "geo":
-            raise ValueError("M3 requires the geo corpus")
-        hits, graph = retrieve(retriever(corpus, encoder, aliases), question, docs, algorithm, budget, k)
+            raise ValueError("Graph search requires the geo corpus")
+        engine = retriever(corpus, encoder, aliases)
+        if mode=="M3":
+            hits, graph = retrieve(engine, question, docs, algorithm, budget, k)
+        else:
+            hits, graph = ranked_search(engine,question,docs,algorithm,budget,k,calibration,
+                                        contrastive,mode=="M5" and correction and verification)
     else:
         hits = [] if mode == "M0" else retriever(corpus, encoder, aliases).search(question, mode, k, docs)
     info = dict(mode=mode, evidence=hits, retrieval_s=perf_counter()-start)
@@ -41,10 +49,20 @@ def events(question, mode="M2", k=5, corpus="geo", encoder="concept", aliases=Tr
     if retrieve_only:
         return
     if graph and graph["status"] != "complete":
+        if mode=="M5" and verification:
+            info = dict(info,verification={"verified":False,"reason":graph["status"]},history=[],retry_count=0)
         yield {"result": dict(**info, answer="UNKNOWN", citations=[], invalid_citations=[],
                               raw="", usage={}, model=None, elapsed_s=perf_counter()-start)}
         return
     client = client or OllamaClient()
+    if mode=="M5" and verification:
+        # Hold generated text until it has been checked. Never stream a rejected draft.
+        final = verify_answer(graph["effective_question"],hits,graph,client,parse,correction)
+        final["elapsed_s"] = perf_counter()-start
+        refs = "".join(f"[{i}]" for i,d in enumerate(hits,1) if d["id"] in final["citations"])
+        yield {"token": (final["answer"]+" "+refs).strip()}
+        yield {"result": dict(**info,**final)}
+        return
     parts = []
     for event in client.stream(prompt(question, mode, hits)):
         if "token" in event:
