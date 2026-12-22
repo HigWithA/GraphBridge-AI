@@ -6,7 +6,15 @@ Multi-Hop Retrieval-Augmented Reasoning and Hallucination Mitigation for Low-Res
 
 研究问题是，当孟加拉语问题所需的证据分散在不同语言的文档中时，图搜索与证据校验能否在保持作答覆盖率的同时减少无依据的回答？
 
-当前版本 v0.3.0 提供本地环境检查页、FastAPI 接口、模型探测和自动测试。支持闭卷、单语检索和跨语言混合检索三种问答模式。图搜索在下一阶段实现。详见[研究设计](docs/research.md)和[开发计划](docs/roadmap.md)。
+当前版本 v0.4.0 提供本地环境检查页、FastAPI 接口、模型探测和自动测试。支持闭卷、单语检索和跨语言混合检索三种问答模式。M3 现支持行政区划知识图谱与多跳路径搜索。详见[研究设计](docs/research.md)和[开发计划](docs/roadmap.md)。
+
+## M3 多跳检索
+
+```sh
+.venv/bin/python -m scripts.chat 'Which district does Baramchal Union belong to?' --mode M3 --retrieve-only
+```
+
+预期路径为 Baramchal → Kulaura → Moulvibazar。详见[搜索策略、接口与实验结果](docs/graph.md)。
 
 ## 基线问答
 

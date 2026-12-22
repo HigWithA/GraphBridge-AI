@@ -1,0 +1,217 @@
+{
+  "corpus": {
+    "district": 64,
+    "edges": 3683,
+    "ignored": 0,
+    "nodes": 3872,
+    "union": 3214,
+    "upazila": 594
+  },
+  "methods": {
+    "M2": {
+      "chain@5": {
+        "n": 45,
+        "value": 0.044444
+      },
+      "n": 100,
+      "recall@1": {
+        "n": 85,
+        "value": 0.641176
+      },
+      "recall@5": {
+        "n": 85,
+        "value": 0.747059
+      }
+    },
+    "astar-3": {
+      "chain@5": {
+        "n": 45,
+        "value": 1
+      },
+      "expanded": 1.69,
+      "n": 100,
+      "popped": 2.6,
+      "recall@1": {
+        "n": 85,
+        "value": 0.735294
+      },
+      "recall@5": {
+        "n": 85,
+        "value": 1.0
+      },
+      "status": {
+        "budget_exhausted": 10,
+        "complete": 85,
+        "conflict": 5
+      }
+    },
+    "astar-32": {
+      "chain@5": {
+        "n": 45,
+        "value": 1
+      },
+      "expanded": 2.02,
+      "n": 100,
+      "popped": 2.96,
+      "recall@1": {
+        "n": 85,
+        "value": 0.735294
+      },
+      "recall@5": {
+        "n": 85,
+        "value": 1.0
+      },
+      "status": {
+        "complete": 85,
+        "conflict": 5,
+        "no_path": 10
+      }
+    },
+    "bfs-3": {
+      "chain@5": {
+        "n": 45,
+        "value": 0.444444
+      },
+      "expanded": 2.8,
+      "n": 100,
+      "popped": 3,
+      "recall@1": {
+        "n": 85,
+        "value": 0.117647
+      },
+      "recall@5": {
+        "n": 85,
+        "value": 0.235294
+      },
+      "status": {
+        "budget_exhausted": 80,
+        "complete": 20
+      }
+    },
+    "bfs-32": {
+      "chain@5": {
+        "n": 45,
+        "value": 1
+      },
+      "expanded": 4.83,
+      "n": 100,
+      "popped": 5.85,
+      "recall@1": {
+        "n": 85,
+        "value": 0.735294
+      },
+      "recall@5": {
+        "n": 85,
+        "value": 1.0
+      },
+      "status": {
+        "complete": 85,
+        "conflict": 5,
+        "no_path": 10
+      }
+    },
+    "dijkstra-3": {
+      "chain@5": {
+        "n": 45,
+        "value": 0.444444
+      },
+      "expanded": 2.8,
+      "n": 100,
+      "popped": 3,
+      "recall@1": {
+        "n": 85,
+        "value": 0.117647
+      },
+      "recall@5": {
+        "n": 85,
+        "value": 0.235294
+      },
+      "status": {
+        "budget_exhausted": 80,
+        "complete": 20
+      }
+    },
+    "dijkstra-32": {
+      "chain@5": {
+        "n": 45,
+        "value": 1
+      },
+      "expanded": 4.52,
+      "n": 100,
+      "popped": 5.46,
+      "recall@1": {
+        "n": 85,
+        "value": 0.735294
+      },
+      "recall@5": {
+        "n": 85,
+        "value": 1.0
+      },
+      "status": {
+        "complete": 85,
+        "conflict": 5,
+        "no_path": 10
+      }
+    },
+    "direct": {
+      "chain@5": {
+        "n": 45,
+        "value": 1
+      },
+      "n": 100,
+      "recall@1": {
+        "n": 85,
+        "value": 0.735294
+      },
+      "recall@5": {
+        "n": 85,
+        "value": 1.0
+      }
+    },
+    "type_only-3": {
+      "chain@5": {
+        "n": 45,
+        "value": 1
+      },
+      "expanded": 1.78,
+      "n": 100,
+      "popped": 2.68,
+      "recall@1": {
+        "n": 85,
+        "value": 0.735294
+      },
+      "recall@5": {
+        "n": 85,
+        "value": 1.0
+      },
+      "status": {
+        "budget_exhausted": 10,
+        "complete": 85,
+        "conflict": 5
+      }
+    },
+    "type_only-32": {
+      "chain@5": {
+        "n": 45,
+        "value": 1
+      },
+      "expanded": 2.1,
+      "n": 100,
+      "popped": 3.04,
+      "recall@1": {
+        "n": 85,
+        "value": 0.735294
+      },
+      "recall@5": {
+        "n": 85,
+        "value": 1.0
+      },
+      "status": {
+        "complete": 85,
+        "conflict": 5,
+        "no_path": 10
+      }
+    }
+  },
+  "split": "dev"
+}

@@ -2,6 +2,7 @@ import re
 from time import perf_counter
 from functools import lru_cache
 
+from src.graph.search import retrieve
 from src.generation.ollama import OllamaClient
 from src.generation.prompts import prompt
 from src.retrieval.hybrid import Retriever
@@ -24,12 +25,24 @@ def parse(raw, hits):
 
 
 def events(question, mode="M2", k=5, corpus="geo", encoder="concept", aliases=True,
-           client=None, docs=None, retrieve_only=False):
+           client=None, docs=None, retrieve_only=False, algorithm="astar", budget=32):
     start = perf_counter()
-    hits = [] if mode == "M0" else retriever(corpus, encoder, aliases).search(question, mode, k, docs)
+    graph = None
+    if mode == "M3":
+        if corpus != "geo":
+            raise ValueError("M3 requires the geo corpus")
+        hits, graph = retrieve(retriever(corpus, encoder, aliases), question, docs, algorithm, budget, k)
+    else:
+        hits = [] if mode == "M0" else retriever(corpus, encoder, aliases).search(question, mode, k, docs)
     info = dict(mode=mode, evidence=hits, retrieval_s=perf_counter()-start)
+    if graph is not None:
+        info["graph"] = graph
     yield {"retrieval": info}
     if retrieve_only:
+        return
+    if graph and graph["status"] != "complete":
+        yield {"result": dict(**info, answer="UNKNOWN", citations=[], invalid_citations=[],
+                              raw="", usage={}, model=None, elapsed_s=perf_counter()-start)}
         return
     client = client or OllamaClient()
     parts = []
