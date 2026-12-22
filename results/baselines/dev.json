@@ -1,0 +1,174 @@
+{
+  "M1": {
+    "overall": {
+      "n": 100,
+      "chain@5": {
+        "value": 0,
+        "n": 45
+      },
+      "recall@1": {
+        "value": 0.352941,
+        "n": 85
+      },
+      "recall@5": {
+        "value": 0.352941,
+        "n": 85
+      }
+    },
+    "by_task": {
+      "bn_single": {
+        "n": 20,
+        "recall@1": {
+          "value": 1.0,
+          "n": 20
+        },
+        "recall@5": {
+          "value": 1.0,
+          "n": 20
+        }
+      },
+      "cross_multi": {
+        "n": 20,
+        "chain@5": {
+          "value": 0,
+          "n": 20
+        },
+        "recall@1": {
+          "value": 0.0,
+          "n": 20
+        },
+        "recall@5": {
+          "value": 0.0,
+          "n": 20
+        }
+      },
+      "cross_single": {
+        "n": 20,
+        "recall@1": {
+          "value": 0.0,
+          "n": 20
+        },
+        "recall@5": {
+          "value": 0.0,
+          "n": 20
+        }
+      },
+      "en_multi": {
+        "n": 20,
+        "chain@5": {
+          "value": 0,
+          "n": 20
+        },
+        "recall@1": {
+          "value": 0.5,
+          "n": 20
+        },
+        "recall@5": {
+          "value": 0.5,
+          "n": 20
+        }
+      },
+      "robust": {
+        "n": 20,
+        "chain@5": {
+          "value": 0,
+          "n": 5
+        },
+        "recall@1": {
+          "value": 0.0,
+          "n": 5
+        },
+        "recall@5": {
+          "value": 0.0,
+          "n": 5
+        }
+      }
+    }
+  },
+  "M2": {
+    "overall": {
+      "n": 100,
+      "chain@5": {
+        "value": 0.044444,
+        "n": 45
+      },
+      "recall@1": {
+        "value": 0.641176,
+        "n": 85
+      },
+      "recall@5": {
+        "value": 0.747059,
+        "n": 85
+      }
+    },
+    "by_task": {
+      "bn_single": {
+        "n": 20,
+        "recall@1": {
+          "value": 1.0,
+          "n": 20
+        },
+        "recall@5": {
+          "value": 1.0,
+          "n": 20
+        }
+      },
+      "cross_multi": {
+        "n": 20,
+        "chain@5": {
+          "value": 0.1,
+          "n": 20
+        },
+        "recall@1": {
+          "value": 0.5,
+          "n": 20
+        },
+        "recall@5": {
+          "value": 0.55,
+          "n": 20
+        }
+      },
+      "cross_single": {
+        "n": 20,
+        "recall@1": {
+          "value": 0.6,
+          "n": 20
+        },
+        "recall@5": {
+          "value": 1.0,
+          "n": 20
+        }
+      },
+      "en_multi": {
+        "n": 20,
+        "chain@5": {
+          "value": 0,
+          "n": 20
+        },
+        "recall@1": {
+          "value": 0.5,
+          "n": 20
+        },
+        "recall@5": {
+          "value": 0.5,
+          "n": 20
+        }
+      },
+      "robust": {
+        "n": 20,
+        "chain@5": {
+          "value": 0,
+          "n": 5
+        },
+        "recall@1": {
+          "value": 0.5,
+          "n": 5
+        },
+        "recall@5": {
+          "value": 0.5,
+          "n": 5
+        }
+      }
+    }
+  }
+}

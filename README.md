@@ -6,7 +6,18 @@ Multi-Hop Retrieval-Augmented Reasoning and Hallucination Mitigation for Low-Res
 
 研究问题是，当孟加拉语问题所需的证据分散在不同语言的文档中时，图搜索与证据校验能否在保持作答覆盖率的同时减少无依据的回答？
 
-当前版本 v0.2.0 提供本地环境检查页、FastAPI 接口、模型探测和自动测试。问答、检索和图搜索尚在规划中。详见[研究设计](docs/research.md)和[开发计划](docs/roadmap.md)。
+当前版本 v0.3.0 提供本地环境检查页、FastAPI 接口、模型探测和自动测试。支持闭卷、单语检索和跨语言混合检索三种问答模式。图搜索在下一阶段实现。详见[研究设计](docs/research.md)和[开发计划](docs/roadmap.md)。
+
+## 基线问答
+
+完成下方数据准备后，在项目根目录运行。第一行只检索，不需要启动模型。第二行需要 Ollama 提供本地生成服务。
+
+```sh
+.venv/bin/python -m scripts.chat 'কুশখালী ইউনিয়নটি কোন উপজেলায় অবস্থিত?' --retrieve-only
+.venv/bin/python -m scripts.chat 'কুশখালী ইউনিয়নটি কোন উপজেলায় অবস্থিত?'
+```
+
+[接口、实验命令和指标](docs/baselines.md) · [开发集检索汇总](results/baselines/dev.json)
 
 ## 数据准备
 

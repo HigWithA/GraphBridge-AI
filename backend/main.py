@@ -5,9 +5,11 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
 from src.generation import ollama
+from backend.routes import router
 
 UI = Path(__file__).resolve().parents[1] / "frontend"
-app = FastAPI(title="GraphBridge AI", version="0.2.0")
+app = FastAPI(title="GraphBridge AI", version="0.3.0")
+app.include_router(router)
 
 
 @app.get("/api/health")
