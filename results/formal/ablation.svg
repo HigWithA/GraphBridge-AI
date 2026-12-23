@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388"><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, PingFang SC, sans-serif" fill="#162849">
+<text x="24" y="36" font-size="22" font-weight="bold">检索消融与完整链命中率</text>
+<text x="24" y="65" font-size="15" fill="#546681">test  /  flat 与 M4 对照，其余移除项与 M5 对照</text>
+<text x="24" y="110">M4</text>
+<rect x="182" y="94" width="475" height="20" fill="#eef3fc"/>
+<rect x="182" y="94" width="475.000" height="20" fill="#3964fe"/>
+<text x="750" y="110" text-anchor="end">100.00%</text>
+<text x="24" y="155">flat</text>
+<rect x="182" y="139" width="475" height="20" fill="#eef3fc"/>
+<rect x="182" y="139" width="21.111" height="20" fill="#3964fe"/>
+<text x="750" y="155" text-anchor="end">4.44%</text>
+<text x="24" y="200">M5</text>
+<rect x="182" y="184" width="475" height="20" fill="#eef3fc"/>
+<rect x="182" y="184" width="475.000" height="20" fill="#3964fe"/>
+<text x="750" y="200" text-anchor="end">100.00%</text>
+<text x="24" y="245">no_calibration</text>
+<rect x="182" y="229" width="475" height="20" fill="#eef3fc"/>
+<rect x="182" y="229" width="475.000" height="20" fill="#3964fe"/>
+<text x="750" y="245" text-anchor="end">100.00%</text>
+<text x="24" y="290">no_contrastive</text>
+<rect x="182" y="274" width="475" height="20" fill="#eef3fc"/>
+<rect x="182" y="274" width="475.000" height="20" fill="#3964fe"/>
+<text x="750" y="290" text-anchor="end">100.00%</text>
+<text x="24" y="335">no_refetch</text>
+<rect x="182" y="319" width="475" height="20" fill="#eef3fc"/>
+<rect x="182" y="319" width="475.000" height="20" fill="#3964fe"/>
+<text x="750" y="335" text-anchor="end">100.00%</text>
+</g></svg>

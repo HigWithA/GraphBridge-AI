@@ -1,0 +1,1774 @@
+{
+  "all": {
+    "M0": {
+      "n": 400
+    },
+    "M1": {
+      "n": 400,
+      "chain@5": {
+        "value": 0.011111,
+        "n": 180
+      },
+      "recall@1": {
+        "value": 0.351471,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 0.355882,
+        "n": 340
+      },
+      "retrieval_ms": {
+        "value": 0.622686,
+        "n": 400
+      }
+    },
+    "M2": {
+      "n": 400,
+      "chain@5": {
+        "value": 0.044444,
+        "n": 180
+      },
+      "recall@1": {
+        "value": 0.652941,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 0.747059,
+        "n": 340
+      },
+      "retrieval_ms": {
+        "value": 9.00365,
+        "n": 400
+      }
+    },
+    "M3": {
+      "n": 400,
+      "chain@5": {
+        "value": 1,
+        "n": 180
+      },
+      "expanded": {
+        "value": 2.03,
+        "n": 400
+      },
+      "path_match": {
+        "value": 1,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.735294,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 340
+      },
+      "retrieval_ms": {
+        "value": 10.712084,
+        "n": 400
+      },
+      "search_ms": {
+        "value": 0.071145,
+        "n": 400
+      }
+    },
+    "M4": {
+      "n": 400,
+      "chain@5": {
+        "value": 1,
+        "n": 180
+      },
+      "expanded": {
+        "value": 2.395,
+        "n": 400
+      },
+      "path_match": {
+        "value": 1,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.735294,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 340
+      },
+      "retrieval_ms": {
+        "value": 11.781888,
+        "n": 400
+      },
+      "search_ms": {
+        "value": 0.062179,
+        "n": 400
+      }
+    },
+    "M5": {
+      "n": 400,
+      "chain@5": {
+        "value": 1,
+        "n": 180
+      },
+      "expanded": {
+        "value": 4.4675,
+        "n": 400
+      },
+      "path_match": {
+        "value": 1,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.735294,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 340
+      },
+      "retrieval_ms": {
+        "value": 15.46036,
+        "n": 400
+      },
+      "search_ms": {
+        "value": 0.06928,
+        "n": 400
+      }
+    },
+    "BFS": {
+      "n": 400,
+      "chain@5": {
+        "value": 1,
+        "n": 180
+      },
+      "expanded": {
+        "value": 4.995,
+        "n": 400
+      },
+      "path_match": {
+        "value": 1,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.735294,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 340
+      },
+      "retrieval_ms": {
+        "value": 10.546161,
+        "n": 400
+      },
+      "search_ms": {
+        "value": 0.069437,
+        "n": 400
+      }
+    },
+    "Dijkstra": {
+      "n": 400,
+      "chain@5": {
+        "value": 1,
+        "n": 180
+      },
+      "expanded": {
+        "value": 4.675,
+        "n": 400
+      },
+      "path_match": {
+        "value": 1,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.735294,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 340
+      },
+      "retrieval_ms": {
+        "value": 11.037739,
+        "n": 400
+      },
+      "search_ms": {
+        "value": 0.067808,
+        "n": 400
+      }
+    },
+    "flat": {
+      "n": 400,
+      "chain@5": {
+        "value": 0.044444,
+        "n": 180
+      },
+      "recall@1": {
+        "value": 0.735294,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 0.747059,
+        "n": 340
+      },
+      "retrieval_ms": {
+        "value": 19.412817,
+        "n": 400
+      }
+    },
+    "no_calibration": {
+      "n": 400,
+      "chain@5": {
+        "value": 1,
+        "n": 180
+      },
+      "expanded": {
+        "value": 4.4675,
+        "n": 400
+      },
+      "path_match": {
+        "value": 1,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.735294,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 340
+      },
+      "retrieval_ms": {
+        "value": 16.17632,
+        "n": 400
+      },
+      "search_ms": {
+        "value": 0.072153,
+        "n": 400
+      }
+    },
+    "no_contrastive": {
+      "n": 400,
+      "chain@5": {
+        "value": 1,
+        "n": 180
+      },
+      "expanded": {
+        "value": 4.47,
+        "n": 400
+      },
+      "path_match": {
+        "value": 1,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.735294,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 340
+      },
+      "retrieval_ms": {
+        "value": 15.830344,
+        "n": 400
+      },
+      "search_ms": {
+        "value": 0.073281,
+        "n": 400
+      }
+    },
+    "no_refetch": {
+      "n": 400,
+      "chain@5": {
+        "value": 1,
+        "n": 180
+      },
+      "expanded": {
+        "value": 2.395,
+        "n": 400
+      },
+      "path_match": {
+        "value": 1,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.735294,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 340
+      },
+      "retrieval_ms": {
+        "value": 10.687456,
+        "n": 400
+      },
+      "search_ms": {
+        "value": 0.062762,
+        "n": 400
+      }
+    }
+  },
+  "bn_single": {
+    "M0": {
+      "n": 80
+    },
+    "M1": {
+      "n": 80,
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 0.270483,
+        "n": 80
+      }
+    },
+    "M2": {
+      "n": 80,
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.891826,
+        "n": 80
+      }
+    },
+    "M3": {
+      "n": 80,
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.644285,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.079826,
+        "n": 80
+      }
+    },
+    "M4": {
+      "n": 80,
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.752888,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.066047,
+        "n": 80
+      }
+    },
+    "M5": {
+      "n": 80,
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.6547,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.064759,
+        "n": 80
+      }
+    },
+    "BFS": {
+      "n": 80,
+      "expanded": {
+        "value": 4.95,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.42469,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.075759,
+        "n": 80
+      }
+    },
+    "Dijkstra": {
+      "n": 80,
+      "expanded": {
+        "value": 4.95,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.36396,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.068639,
+        "n": 80
+      }
+    },
+    "flat": {
+      "n": 80,
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 5.627481,
+        "n": 80
+      }
+    },
+    "no_calibration": {
+      "n": 80,
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.721981,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.066189,
+        "n": 80
+      }
+    },
+    "no_contrastive": {
+      "n": 80,
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.608668,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.061893,
+        "n": 80
+      }
+    },
+    "no_refetch": {
+      "n": 80,
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.675531,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.066196,
+        "n": 80
+      }
+    }
+  },
+  "cross_multi": {
+    "M0": {
+      "n": 80
+    },
+    "M1": {
+      "n": 80,
+      "chain@5": {
+        "value": 0,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 0.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 0.088958,
+        "n": 80
+      }
+    },
+    "M2": {
+      "n": 80,
+      "chain@5": {
+        "value": 0.075,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.4875,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 0.5375,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.374979,
+        "n": 80
+      }
+    },
+    "M3": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.187463,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.068978,
+        "n": 80
+      }
+    },
+    "M4": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.510325,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.061185,
+        "n": 80
+      }
+    },
+    "M5": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.30307,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.063382,
+        "n": 80
+      }
+    },
+    "BFS": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 6.525,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.237454,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.070836,
+        "n": 80
+      }
+    },
+    "Dijkstra": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 5.475,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.18126,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.074336,
+        "n": 80
+      }
+    },
+    "flat": {
+      "n": 80,
+      "chain@5": {
+        "value": 0.075,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 0.5375,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 4.726048,
+        "n": 80
+      }
+    },
+    "no_calibration": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.368639,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.064745,
+        "n": 80
+      }
+    },
+    "no_contrastive": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.391658,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.066574,
+        "n": 80
+      }
+    },
+    "no_refetch": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.341881,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.065255,
+        "n": 80
+      }
+    }
+  },
+  "cross_single": {
+    "M0": {
+      "n": 80
+    },
+    "M1": {
+      "n": 80,
+      "recall@1": {
+        "value": 0.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 0.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 0.077245,
+        "n": 80
+      }
+    },
+    "M2": {
+      "n": 80,
+      "recall@1": {
+        "value": 0.675,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.659692,
+        "n": 80
+      }
+    },
+    "M3": {
+      "n": 80,
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.450492,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.07494,
+        "n": 80
+      }
+    },
+    "M4": {
+      "n": 80,
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.672516,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.067999,
+        "n": 80
+      }
+    },
+    "M5": {
+      "n": 80,
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.696584,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.062662,
+        "n": 80
+      }
+    },
+    "BFS": {
+      "n": 80,
+      "expanded": {
+        "value": 4.975,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.551177,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.075369,
+        "n": 80
+      }
+    },
+    "Dijkstra": {
+      "n": 80,
+      "expanded": {
+        "value": 4.975,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.456733,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.068937,
+        "n": 80
+      }
+    },
+    "flat": {
+      "n": 80,
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 5.2281,
+        "n": 80
+      }
+    },
+    "no_calibration": {
+      "n": 80,
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 3.017705,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.064943,
+        "n": 80
+      }
+    },
+    "no_contrastive": {
+      "n": 80,
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.982199,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.07588,
+        "n": 80
+      }
+    },
+    "no_refetch": {
+      "n": 80,
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.832762,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.066147,
+        "n": 80
+      }
+    }
+  },
+  "en_multi": {
+    "M0": {
+      "n": 80
+    },
+    "M1": {
+      "n": 80,
+      "chain@5": {
+        "value": 0.025,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.49375,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 0.5125,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 2.300865,
+        "n": 80
+      }
+    },
+    "M2": {
+      "n": 80,
+      "chain@5": {
+        "value": 0.0125,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.49375,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 0.50625,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 4.494398,
+        "n": 80
+      }
+    },
+    "M3": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 4.539943,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.048111,
+        "n": 80
+      }
+    },
+    "M4": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 4.474861,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.034019,
+        "n": 80
+      }
+    },
+    "M5": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 4.837529,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.032307,
+        "n": 80
+      }
+    },
+    "BFS": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2.35,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 4.536319,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.041773,
+        "n": 80
+      }
+    },
+    "Dijkstra": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2.3,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 4.567529,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.042469,
+        "n": 80
+      }
+    },
+    "flat": {
+      "n": 80,
+      "chain@5": {
+        "value": 0.0125,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 0.50625,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 9.663427,
+        "n": 80
+      }
+    },
+    "no_calibration": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 4.947514,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.035282,
+        "n": 80
+      }
+    },
+    "no_contrastive": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 4.628702,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.033161,
+        "n": 80
+      }
+    },
+    "no_refetch": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 4.738158,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.031887,
+        "n": 80
+      }
+    }
+  },
+  "robust": {
+    "M0": {
+      "n": 80
+    },
+    "M1": {
+      "n": 80,
+      "chain@5": {
+        "value": 0,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.0,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 0.0,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 0.375877,
+        "n": 80
+      }
+    },
+    "M2": {
+      "n": 80,
+      "chain@5": {
+        "value": 0.05,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.475,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 0.525,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 32.597356,
+        "n": 80
+      }
+    },
+    "M3": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 20
+      },
+      "expanded": {
+        "value": 4.15,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 41.738236,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.083868,
+        "n": 80
+      }
+    },
+    "M4": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 20
+      },
+      "expanded": {
+        "value": 5.975,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 46.49885,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.081647,
+        "n": 80
+      }
+    },
+    "M5": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 20
+      },
+      "expanded": {
+        "value": 16.3375,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 64.809916,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.123291,
+        "n": 80
+      }
+    },
+    "BFS": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 20
+      },
+      "expanded": {
+        "value": 6.175,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 40.981167,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.083449,
+        "n": 80
+      }
+    },
+    "Dijkstra": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 20
+      },
+      "expanded": {
+        "value": 5.675,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 43.619214,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.084662,
+        "n": 80
+      }
+    },
+    "flat": {
+      "n": 80,
+      "chain@5": {
+        "value": 0.05,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 0.525,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 71.819027,
+        "n": 80
+      }
+    },
+    "no_calibration": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 20
+      },
+      "expanded": {
+        "value": 16.3375,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 67.825763,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.129605,
+        "n": 80
+      }
+    },
+    "no_contrastive": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 20
+      },
+      "expanded": {
+        "value": 16.35,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 66.540492,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.128896,
+        "n": 80
+      }
+    },
+    "no_refetch": {
+      "n": 80,
+      "chain@5": {
+        "value": 1,
+        "n": 20
+      },
+      "expanded": {
+        "value": 5.975,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 40.848947,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.084326,
+        "n": 80
+      }
+    }
+  }
+}

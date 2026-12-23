@@ -1,0 +1,41 @@
+[
+  {
+    "metric": "chain@5",
+    "contrast": "M3 minus M2",
+    "n": 180,
+    "districts": 37,
+    "difference": 0.9555555555555556,
+    "seed": 57,
+    "repetitions": 2000,
+    "district_bootstrap_95": [
+      0.9257425742574258,
+      0.9831460674157303
+    ]
+  },
+  {
+    "metric": "expanded",
+    "contrast": "M3 minus BFS",
+    "n": 400,
+    "districts": 37,
+    "difference": -2.965,
+    "seed": 57,
+    "repetitions": 2000,
+    "district_bootstrap_95": [
+      -3.137299771167048,
+      -2.788265306122449
+    ]
+  },
+  {
+    "metric": "expanded",
+    "contrast": "M3 minus Dijkstra",
+    "n": 400,
+    "districts": 37,
+    "difference": -2.645,
+    "seed": 57,
+    "repetitions": 2000,
+    "district_bootstrap_95": [
+      -2.792771084337349,
+      -2.488095238095238
+    ]
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "split": "test",
+  "methods": {
+    "M0": {},
+    "M1": {},
+    "M2": {},
+    "M3": {},
+    "M4": {},
+    "M5": {},
+    "BFS": {
+      "algorithm": "bfs"
+    },
+    "Dijkstra": {
+      "algorithm": "dijkstra"
+    },
+    "flat": {},
+    "no_calibration": {
+      "calibration": false
+    },
+    "no_contrastive": {
+      "contrastive": false
+    },
+    "no_refetch": {
+      "correction": false
+    }
+  },
+  "backend": "retrieval",
+  "limit": 0,
+  "seed": 57,
+  "k": 5,
+  "budget": 32,
+  "encoder": "concept",
+  "hashes": {
+    "data/processed/test.jsonl": "f280cda107cdc3d048f6d246df0c1e30b48f025540aa9b39c2b912fe51f7f66d",
+    "data/corpus/geo.jsonl": "9ebb408ccaec0826a8d5259e7e37c81b12e44782e26183af9950ff4ebbfd8b1b",
+    "data/corpus/aliases.jsonl": "39913f01c7a1c60701e61c229bea405b7d720e1e1d6ff65a5569836e030449bc",
+    "src/calibration/weights.json": "2e77d1a53f35e0300773250000137cf9b982d6878b0b027974da844b7b3bdbe2",
+    "experiments/formal.py": "5624aeed8c4573ff81051a04d630d1bf2db2330c6593f218d58af011663d2164",
+    "src/__init__.py": "93e17361371b4791ca887e7f9e9847d615533694d000de8e7e41b72e18daaf1c",
+    "src/calibration/__init__.py": "64b32fed8b0b670d9c3e084d635951757989a1f6ab331ba5b91fefe2fc5472f4",
+    "src/calibration/features.py": "1c6dba7edf749ee27191e5f3c57a40df2a7aae837e99e7851e48d77b91244b52",
+    "src/calibration/model.py": "001439e08cb3e573ff55f62a1e45974bdd858ac896a196b4b66098d944c7dedc",
+    "src/calibration/trainer.py": "aeb64c85b007749cdc1bf8f3eae541b8c5ec9d904dec3b2c161847dce76e4214",
+    "src/evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/evaluation/metrics.py": "6236c6b905adbe39118530e2616b4523becf8349f809a05f52005b5a8cd48ace",
+    "src/generation/__init__.py": "de3a113111970bc17ea60368b55cea81790379ca1d66a25683ae6d09673ad450",
+    "src/generation/ollama.py": "dba2975a3d3ffbec72a739b2c461f250b45fa8f692bd842013c4f33c9ee0263c",
+    "src/generation/prompts.py": "6d50465465c14ff6237a2b65e23a6bf6493432dcf5a96f17de15ddd0ce0d6430",
+    "src/graph/__init__.py": "fa27c0883ba4e36df7b2ca32c2097cb866f49ea38ed84ac8dc21e0fcf27170e0",
+    "src/graph/knowledge.py": "8fd5459a250f2545d894c95205f85f061aaa75bb3d0d848c47f5a4ecdfcdcff8",
+    "src/graph/search.py": "76d9a3896c5dcc6025f872ee7559b0309014bc8be6f6212fb44a6015c6f318ad",
+    "src/pipeline.py": "7f2266ef8ef840565d8cca3c899bd98b8a7000ffd8a021438165bab3440b021a",
+    "src/retrieval/__init__.py": "f10bf8396e20acf12bb6a4e3d9dece535938768d99ab33c83a7383122acf15e0",
+    "src/retrieval/bm25.py": "f2e4f7ece221f132afc46719e240215dd55ad7ba2334c5eef32eb6d65eb63921",
+    "src/retrieval/dataset.py": "5264969c2dbe8f4cd390181dce97bf0bbaf3544ef41ec088dea8b979c02913d3",
+    "src/retrieval/embedding.py": "cdfc8e96733da9de5e900ed9dc7eca66d58c2a2a122279c8da5f42258818ccb7",
+    "src/retrieval/hybrid.py": "19325b4ef16ff17bfb50a49d094e0c28758257eb0043a35d118001a4403a2ba7",
+    "src/retrieval/reranker.py": "0b8c531dd6b4d809d609e2843e7e95f7cc94caf7b9c2583425e328f20016334e",
+    "src/retrieval/tokenizer.py": "4abb7c460b78e58a15d71cc026d30bf748e31b69d1ddf928d51a597def61cf98",
+    "src/retrieval/vector_store.py": "7c100ac5a18a67c3f5aeb1c5215bee7e992283c4c15fd0adf33cdab21ec9076a",
+    "src/verification/__init__.py": "5d538f196416da060b797fe1715b802b366a95b7f88c99892fdc9dc8410d3818",
+    "src/verification/checker.py": "027681e180b916027b94b1d9ad670e33a6c287fd3a93eaa65b7f3bae777c229b",
+    "src/verification/correction.py": "a8f276f39ca910ae5db86867f216d98d394e8fbd3c1d55164a4ccb88b4f82a07"
+  }
+}

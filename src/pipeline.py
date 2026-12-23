@@ -28,7 +28,7 @@ def parse(raw, hits):
 
 def events(question, mode="M2", k=5, corpus="geo", encoder="concept", aliases=True,
            client=None, docs=None, retrieve_only=False, algorithm="astar", budget=32,
-           calibration=True, contrastive=True, correction=True, verification=True):
+           calibration=True, contrastive=True, correction=True, verification=True, refetch=None):
     start = perf_counter()
     graph = None
     if mode in ("M3","M4","M5"):
@@ -39,7 +39,7 @@ def events(question, mode="M2", k=5, corpus="geo", encoder="concept", aliases=Tr
             hits, graph = retrieve(engine, question, docs, algorithm, budget, k)
         else:
             hits, graph = ranked_search(engine,question,docs,algorithm,budget,k,calibration,
-                                        contrastive,mode=="M5" and correction and verification)
+                                        contrastive,mode=="M5" and (correction and verification if refetch is None else refetch))
     else:
         hits = [] if mode == "M0" else retriever(corpus, encoder, aliases).search(question, mode, k, docs)
     info = dict(mode=mode, evidence=hits, retrieval_s=perf_counter()-start)

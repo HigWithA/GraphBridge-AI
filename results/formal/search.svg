@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="253" viewBox="0 0 780 253"><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, PingFang SC, sans-serif" fill="#162849">
+<text x="24" y="36" font-size="22" font-weight="bold">每题平均扩展节点数</text>
+<text x="24" y="65" font-size="15" fill="#546681">test  /  M3 使用 A* · 出队预算 32 · 越低越省搜索工作量</text>
+<text x="24" y="110">BFS</text>
+<rect x="182" y="94" width="475" height="20" fill="#eef3fc"/>
+<rect x="182" y="94" width="475.000" height="20" fill="#3964fe"/>
+<text x="750" y="110" text-anchor="end">4.995</text>
+<text x="24" y="155">Dijkstra</text>
+<rect x="182" y="139" width="475" height="20" fill="#eef3fc"/>
+<rect x="182" y="139" width="444.570" height="20" fill="#3964fe"/>
+<text x="750" y="155" text-anchor="end">4.675</text>
+<text x="24" y="200">M3</text>
+<rect x="182" y="184" width="475" height="20" fill="#eef3fc"/>
+<rect x="182" y="184" width="193.043" height="20" fill="#3964fe"/>
+<text x="750" y="200" text-anchor="end">2.030</text>
+</g></svg>
