@@ -1,0 +1,41 @@
+[
+  {
+    "metric": "em",
+    "contrast": "M5 minus M4",
+    "n": 340,
+    "districts": 37,
+    "difference": 0.5264705882352941,
+    "seed": 57,
+    "repetitions": 2000,
+    "district_bootstrap_95": [
+      0.4565916398713826,
+      0.5948275862068966
+    ]
+  },
+  {
+    "metric": "em",
+    "contrast": "M5 minus no_check",
+    "n": 340,
+    "districts": 37,
+    "difference": 0.5264705882352941,
+    "seed": 57,
+    "repetitions": 2000,
+    "district_bootstrap_95": [
+      0.4565916398713826,
+      0.5948275862068966
+    ]
+  },
+  {
+    "metric": "accuracy",
+    "contrast": "M5 minus M2",
+    "n": 400,
+    "districts": 37,
+    "difference": 0.6175,
+    "seed": 57,
+    "repetitions": 2000,
+    "district_bootstrap_95": [
+      0.570694087403599,
+      0.6658227848101266
+    ]
+  }
+]

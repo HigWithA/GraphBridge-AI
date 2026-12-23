@@ -1,0 +1,4332 @@
+{
+  "all": {
+    "M0": {
+      "n": 400,
+      "accuracy": {
+        "value": 0.07,
+        "n": 400
+      },
+      "conditional_wrong_assertion": {
+        "value": 1,
+        "n": 142
+      },
+      "correct_refusal": {
+        "value": 0.466667,
+        "n": 60
+      },
+      "coverage": {
+        "value": 0.355,
+        "n": 400
+      },
+      "em": {
+        "value": 0,
+        "n": 340
+      },
+      "f1": {
+        "value": 0.001961,
+        "n": 340
+      },
+      "false_refusal": {
+        "value": 0.676471,
+        "n": 340
+      },
+      "latency_s": {
+        "value": 0.203979,
+        "n": 400
+      },
+      "raw_em": {
+        "value": 0,
+        "n": 340
+      },
+      "refusal_broken": {
+        "value": 0.3,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 0.65,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 0.45,
+        "n": 20
+      },
+      "wrong_assertion": {
+        "value": 0.355,
+        "n": 400
+      }
+    },
+    "M1": {
+      "n": 400,
+      "accuracy": {
+        "value": 0.3375,
+        "n": 400
+      },
+      "chain@5": {
+        "value": 0.011111,
+        "n": 180
+      },
+      "citation_precision": {
+        "value": 0.247059,
+        "n": 340
+      },
+      "citation_recall": {
+        "value": 0.238235,
+        "n": 340
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.25,
+        "n": 100
+      },
+      "correct_refusal": {
+        "value": 1,
+        "n": 60
+      },
+      "coverage": {
+        "value": 0.25,
+        "n": 400
+      },
+      "em": {
+        "value": 0.220588,
+        "n": 340
+      },
+      "f1": {
+        "value": 0.23437,
+        "n": 340
+      },
+      "false_refusal": {
+        "value": 0.705882,
+        "n": 340
+      },
+      "latency_s": {
+        "value": 0.280953,
+        "n": 400
+      },
+      "raw_em": {
+        "value": 0.220588,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.351471,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 0.355882,
+        "n": 340
+      },
+      "refusal_broken": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 1,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 2.098816,
+        "n": 400
+      },
+      "unsupported_proxy": {
+        "value": 0.26,
+        "n": 100
+      },
+      "wrong_assertion": {
+        "value": 0.0625,
+        "n": 400
+      }
+    },
+    "M2": {
+      "n": 400,
+      "accuracy": {
+        "value": 0.3175,
+        "n": 400
+      },
+      "chain@5": {
+        "value": 0.044444,
+        "n": 180
+      },
+      "citation_precision": {
+        "value": 0.345588,
+        "n": 340
+      },
+      "citation_recall": {
+        "value": 0.316176,
+        "n": 340
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.630542,
+        "n": 203
+      },
+      "correct_refusal": {
+        "value": 0.866667,
+        "n": 60
+      },
+      "coverage": {
+        "value": 0.5075,
+        "n": 400
+      },
+      "em": {
+        "value": 0.220588,
+        "n": 340
+      },
+      "f1": {
+        "value": 0.403529,
+        "n": 340
+      },
+      "false_refusal": {
+        "value": 0.426471,
+        "n": 340
+      },
+      "latency_s": {
+        "value": 0.349221,
+        "n": 400
+      },
+      "raw_em": {
+        "value": 0.220588,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.652941,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 0.747059,
+        "n": 340
+      },
+      "refusal_broken": {
+        "value": 0.9,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 0.85,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 0.85,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 16.451359,
+        "n": 400
+      },
+      "unsupported_proxy": {
+        "value": 0.665025,
+        "n": 203
+      },
+      "wrong_assertion": {
+        "value": 0.32,
+        "n": 400
+      }
+    },
+    "M3": {
+      "n": 400,
+      "accuracy": {
+        "value": 0.4875,
+        "n": 400
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 180
+      },
+      "citation_precision": {
+        "value": 0.870588,
+        "n": 340
+      },
+      "citation_recall": {
+        "value": 0.611765,
+        "n": 340
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.602941,
+        "n": 340
+      },
+      "correct_refusal": {
+        "value": 1,
+        "n": 60
+      },
+      "coverage": {
+        "value": 0.85,
+        "n": 400
+      },
+      "em": {
+        "value": 0.397059,
+        "n": 340
+      },
+      "expanded": {
+        "value": 2.03,
+        "n": 400
+      },
+      "f1": {
+        "value": 0.790266,
+        "n": 340
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 340
+      },
+      "latency_s": {
+        "value": 0.292232,
+        "n": 400
+      },
+      "path_match": {
+        "value": 1,
+        "n": 340
+      },
+      "raw_em": {
+        "value": 0.397059,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.735294,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 340
+      },
+      "refusal_broken": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 1,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 18.401611,
+        "n": 400
+      },
+      "search_ms": {
+        "value": 0.15582,
+        "n": 400
+      },
+      "unsupported_proxy": {
+        "value": 0.602941,
+        "n": 340
+      },
+      "wrong_assertion": {
+        "value": 0.5125,
+        "n": 400
+      }
+    },
+    "M4": {
+      "n": 400,
+      "accuracy": {
+        "value": 0.4875,
+        "n": 400
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 180
+      },
+      "citation_precision": {
+        "value": 0.870588,
+        "n": 340
+      },
+      "citation_recall": {
+        "value": 0.611765,
+        "n": 340
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.602941,
+        "n": 340
+      },
+      "correct_refusal": {
+        "value": 1,
+        "n": 60
+      },
+      "coverage": {
+        "value": 0.85,
+        "n": 400
+      },
+      "em": {
+        "value": 0.397059,
+        "n": 340
+      },
+      "expanded": {
+        "value": 2.395,
+        "n": 400
+      },
+      "f1": {
+        "value": 0.790266,
+        "n": 340
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 340
+      },
+      "latency_s": {
+        "value": 0.229756,
+        "n": 400
+      },
+      "path_match": {
+        "value": 1,
+        "n": 340
+      },
+      "raw_em": {
+        "value": 0.397059,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.735294,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 340
+      },
+      "refusal_broken": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 1,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 16.095014,
+        "n": 400
+      },
+      "search_ms": {
+        "value": 0.119993,
+        "n": 400
+      },
+      "unsupported_proxy": {
+        "value": 0.602941,
+        "n": 340
+      },
+      "wrong_assertion": {
+        "value": 0.5125,
+        "n": 400
+      }
+    },
+    "M5": {
+      "n": 400,
+      "accuracy": {
+        "value": 0.935,
+        "n": 400
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 180
+      },
+      "citation_precision": {
+        "value": 0.923529,
+        "n": 340
+      },
+      "citation_recall": {
+        "value": 0.923529,
+        "n": 340
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 314
+      },
+      "correct_refusal": {
+        "value": 1,
+        "n": 60
+      },
+      "correction_success": {
+        "value": 0.883408,
+        "n": 223
+      },
+      "coverage": {
+        "value": 0.785,
+        "n": 400
+      },
+      "em": {
+        "value": 0.923529,
+        "n": 340
+      },
+      "expanded": {
+        "value": 4.4675,
+        "n": 400
+      },
+      "f1": {
+        "value": 0.923529,
+        "n": 340
+      },
+      "false_refusal": {
+        "value": 0.076471,
+        "n": 340
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 223
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 223
+      },
+      "latency_s": {
+        "value": 0.265214,
+        "n": 400
+      },
+      "path_match": {
+        "value": 1,
+        "n": 340
+      },
+      "raw_em": {
+        "value": 0.4,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.735294,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 340
+      },
+      "refusal_broken": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 1,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 19.673879,
+        "n": 400
+      },
+      "search_ms": {
+        "value": 0.120616,
+        "n": 400
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 314
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 400
+      }
+    },
+    "no_check": {
+      "n": 400,
+      "accuracy": {
+        "value": 0.4875,
+        "n": 400
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 180
+      },
+      "citation_precision": {
+        "value": 0.870588,
+        "n": 340
+      },
+      "citation_recall": {
+        "value": 0.611765,
+        "n": 340
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.602941,
+        "n": 340
+      },
+      "correct_refusal": {
+        "value": 1,
+        "n": 60
+      },
+      "coverage": {
+        "value": 0.85,
+        "n": 400
+      },
+      "em": {
+        "value": 0.397059,
+        "n": 340
+      },
+      "expanded": {
+        "value": 4.4675,
+        "n": 400
+      },
+      "f1": {
+        "value": 0.790266,
+        "n": 340
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 340
+      },
+      "latency_s": {
+        "value": 0.239916,
+        "n": 400
+      },
+      "path_match": {
+        "value": 1,
+        "n": 340
+      },
+      "raw_em": {
+        "value": 0.397059,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.735294,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 340
+      },
+      "refusal_broken": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 1,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 19.429913,
+        "n": 400
+      },
+      "search_ms": {
+        "value": 0.120009,
+        "n": 400
+      },
+      "unsupported_proxy": {
+        "value": 0.602941,
+        "n": 340
+      },
+      "wrong_assertion": {
+        "value": 0.5125,
+        "n": 400
+      }
+    },
+    "no_calibration": {
+      "n": 400,
+      "accuracy": {
+        "value": 0.935,
+        "n": 400
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 180
+      },
+      "citation_precision": {
+        "value": 0.923529,
+        "n": 340
+      },
+      "citation_recall": {
+        "value": 0.923529,
+        "n": 340
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 314
+      },
+      "correct_refusal": {
+        "value": 1,
+        "n": 60
+      },
+      "correction_success": {
+        "value": 0.883408,
+        "n": 223
+      },
+      "coverage": {
+        "value": 0.785,
+        "n": 400
+      },
+      "em": {
+        "value": 0.923529,
+        "n": 340
+      },
+      "expanded": {
+        "value": 4.4675,
+        "n": 400
+      },
+      "f1": {
+        "value": 0.923529,
+        "n": 340
+      },
+      "false_refusal": {
+        "value": 0.076471,
+        "n": 340
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 223
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 223
+      },
+      "latency_s": {
+        "value": 0.26679,
+        "n": 400
+      },
+      "path_match": {
+        "value": 1,
+        "n": 340
+      },
+      "raw_em": {
+        "value": 0.4,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.735294,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 340
+      },
+      "refusal_broken": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 1,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 19.548494,
+        "n": 400
+      },
+      "search_ms": {
+        "value": 0.120855,
+        "n": 400
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 314
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 400
+      }
+    },
+    "no_contrastive": {
+      "n": 400,
+      "accuracy": {
+        "value": 0.935,
+        "n": 400
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 180
+      },
+      "citation_precision": {
+        "value": 0.923529,
+        "n": 340
+      },
+      "citation_recall": {
+        "value": 0.923529,
+        "n": 340
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 314
+      },
+      "correct_refusal": {
+        "value": 1,
+        "n": 60
+      },
+      "correction_success": {
+        "value": 0.883408,
+        "n": 223
+      },
+      "coverage": {
+        "value": 0.785,
+        "n": 400
+      },
+      "em": {
+        "value": 0.923529,
+        "n": 340
+      },
+      "expanded": {
+        "value": 4.47,
+        "n": 400
+      },
+      "f1": {
+        "value": 0.923529,
+        "n": 340
+      },
+      "false_refusal": {
+        "value": 0.076471,
+        "n": 340
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 223
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 223
+      },
+      "latency_s": {
+        "value": 0.267459,
+        "n": 400
+      },
+      "path_match": {
+        "value": 1,
+        "n": 340
+      },
+      "raw_em": {
+        "value": 0.4,
+        "n": 340
+      },
+      "recall@1": {
+        "value": 0.735294,
+        "n": 340
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 340
+      },
+      "refusal_broken": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 1,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 19.500166,
+        "n": 400
+      },
+      "search_ms": {
+        "value": 0.12028,
+        "n": 400
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 314
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 400
+      }
+    }
+  },
+  "bn_single": {
+    "M0": {
+      "n": 80,
+      "accuracy": {
+        "value": 0,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 1,
+        "n": 39
+      },
+      "coverage": {
+        "value": 0.4875,
+        "n": 80
+      },
+      "em": {
+        "value": 0,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.008333,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0.5125,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.22143,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.4875,
+        "n": 80
+      }
+    },
+    "M1": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.925,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.9625,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.9625,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.075,
+        "n": 80
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 0.925,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.944583,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.37498,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.925,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 0.321516,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.075,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.075,
+        "n": 80
+      }
+    },
+    "M2": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.8375,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.89375,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.9,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.1625,
+        "n": 80
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 0.8375,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.886667,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.411829,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.8375,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 8.369657,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.1625,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.1625,
+        "n": 80
+      }
+    },
+    "M3": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.9375,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.975,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.975,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.0625,
+        "n": 80
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 0.9375,
+        "n": 80
+      },
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.960417,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.324574,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.9375,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 8.26609,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.193616,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.0625,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.0625,
+        "n": 80
+      }
+    },
+    "M4": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.9375,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.975,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.975,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.0625,
+        "n": 80
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 0.9375,
+        "n": 80
+      },
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.960417,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.254664,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.9375,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 9.526695,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.16447,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.0625,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.0625,
+        "n": 80
+      }
+    },
+    "M5": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.95,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.95,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.95,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 76
+      },
+      "correction_success": {
+        "value": 0.2,
+        "n": 5
+      },
+      "coverage": {
+        "value": 0.95,
+        "n": 80
+      },
+      "em": {
+        "value": 0.95,
+        "n": 80
+      },
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.95,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0.05,
+        "n": 80
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 5
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 5
+      },
+      "latency_s": {
+        "value": 0.281406,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.95,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 9.481577,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.140773,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 76
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    },
+    "no_check": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.9375,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.975,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.975,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.0625,
+        "n": 80
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 0.9375,
+        "n": 80
+      },
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.960417,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.25956,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.9375,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 9.676237,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.142559,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.0625,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.0625,
+        "n": 80
+      }
+    },
+    "no_calibration": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.95,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.95,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.95,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 76
+      },
+      "correction_success": {
+        "value": 0.2,
+        "n": 5
+      },
+      "coverage": {
+        "value": 0.95,
+        "n": 80
+      },
+      "em": {
+        "value": 0.95,
+        "n": 80
+      },
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.95,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0.05,
+        "n": 80
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 5
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 5
+      },
+      "latency_s": {
+        "value": 0.280326,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.95,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 9.879054,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.141866,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 76
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    },
+    "no_contrastive": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.95,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.95,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.95,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 76
+      },
+      "correction_success": {
+        "value": 0.2,
+        "n": 5
+      },
+      "coverage": {
+        "value": 0.95,
+        "n": 80
+      },
+      "em": {
+        "value": 0.95,
+        "n": 80
+      },
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.95,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0.05,
+        "n": 80
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 5
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 5
+      },
+      "latency_s": {
+        "value": 0.27777,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.95,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 9.681764,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.141104,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 76
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    }
+  },
+  "cross_multi": {
+    "M0": {
+      "n": 80,
+      "accuracy": {
+        "value": 0,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 1,
+        "n": 32
+      },
+      "coverage": {
+        "value": 0.4,
+        "n": 80
+      },
+      "em": {
+        "value": 0,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.0,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0.6,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.204167,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.4,
+        "n": 80
+      }
+    },
+    "M1": {
+      "n": 80,
+      "accuracy": {
+        "value": 0,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 0,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.0,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.0,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 1,
+        "n": 2
+      },
+      "coverage": {
+        "value": 0.025,
+        "n": 80
+      },
+      "em": {
+        "value": 0,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.0,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0.975,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.257604,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 0.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 0.378198,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 1,
+        "n": 2
+      },
+      "wrong_assertion": {
+        "value": 0.025,
+        "n": 80
+      }
+    },
+    "M2": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.025,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 0.075,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.1125,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.05625,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.833333,
+        "n": 12
+      },
+      "coverage": {
+        "value": 0.15,
+        "n": 80
+      },
+      "em": {
+        "value": 0.025,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.0875,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0.85,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.288531,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.025,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.4875,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 0.5375,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 7.211566,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 1,
+        "n": 12
+      },
+      "wrong_assertion": {
+        "value": 0.125,
+        "n": 80
+      }
+    },
+    "M3": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.15,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 1.0,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.50625,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.85,
+        "n": 80
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 0.15,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.702381,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.331785,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.15,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 7.190256,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.191848,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.85,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.85,
+        "n": 80
+      }
+    },
+    "M4": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.15,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 1.0,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.50625,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.85,
+        "n": 80
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 0.15,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.702381,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.258677,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.15,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 7.692477,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.146101,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.85,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.85,
+        "n": 80
+      }
+    },
+    "M5": {
+      "n": 80,
+      "accuracy": {
+        "value": 1,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 1.0,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 1.0,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 80
+      },
+      "correction_success": {
+        "value": 1,
+        "n": 79
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "f1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 79
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 79
+      },
+      "latency_s": {
+        "value": 0.276466,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.15,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 8.32688,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.148327,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    },
+    "no_check": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.15,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 1.0,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.50625,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.85,
+        "n": 80
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 0.15,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.702381,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.270064,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.15,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 8.289297,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.141235,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.85,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.85,
+        "n": 80
+      }
+    },
+    "no_calibration": {
+      "n": 80,
+      "accuracy": {
+        "value": 1,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 1.0,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 1.0,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 80
+      },
+      "correction_success": {
+        "value": 1,
+        "n": 79
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "f1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 79
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 79
+      },
+      "latency_s": {
+        "value": 0.279121,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.15,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 8.294293,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.144081,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    },
+    "no_contrastive": {
+      "n": 80,
+      "accuracy": {
+        "value": 1,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 1.0,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 1.0,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 80
+      },
+      "correction_success": {
+        "value": 1,
+        "n": 79
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "f1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 79
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 79
+      },
+      "latency_s": {
+        "value": 0.279472,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.15,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 8.403922,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.145351,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    }
+  },
+  "cross_single": {
+    "M0": {
+      "n": 80,
+      "accuracy": {
+        "value": 0,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 1,
+        "n": 33
+      },
+      "coverage": {
+        "value": 0.4125,
+        "n": 80
+      },
+      "em": {
+        "value": 0,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.0,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0.5875,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.209376,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.4125,
+        "n": 80
+      }
+    },
+    "M1": {
+      "n": 80,
+      "accuracy": {
+        "value": 0,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.0,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.0,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 1,
+        "n": 1
+      },
+      "coverage": {
+        "value": 0.0125,
+        "n": 80
+      },
+      "em": {
+        "value": 0,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.0,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0.9875,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.210811,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 0.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 0.297743,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 1,
+        "n": 1
+      },
+      "wrong_assertion": {
+        "value": 0.0125,
+        "n": 80
+      }
+    },
+    "M2": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.0125,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.3125,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.3125,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.9875,
+        "n": 80
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 0.0125,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.633095,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.42868,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.0125,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.675,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 8.380059,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.9875,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.9875,
+        "n": 80
+      }
+    },
+    "M3": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.2125,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.5,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.5,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.7875,
+        "n": 80
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 0.2125,
+        "n": 80
+      },
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.725595,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.333168,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.2125,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 8.181071,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.186837,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.7875,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.7875,
+        "n": 80
+      }
+    },
+    "M4": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.2125,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.5,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.5,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.7875,
+        "n": 80
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 0.2125,
+        "n": 80
+      },
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.725595,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.268014,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.2125,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 8.836803,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.153667,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.7875,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.7875,
+        "n": 80
+      }
+    },
+    "M5": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.75,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.75,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.75,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 60
+      },
+      "correction_success": {
+        "value": 0.5,
+        "n": 40
+      },
+      "coverage": {
+        "value": 0.75,
+        "n": 80
+      },
+      "em": {
+        "value": 0.75,
+        "n": 80
+      },
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.75,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0.25,
+        "n": 80
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 40
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 40
+      },
+      "latency_s": {
+        "value": 0.364592,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.2125,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 9.644297,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.140173,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 60
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    },
+    "no_check": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.2125,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.5,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.5,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.7875,
+        "n": 80
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 0.2125,
+        "n": 80
+      },
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.725595,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.282551,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.2125,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 9.381315,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.140149,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.7875,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.7875,
+        "n": 80
+      }
+    },
+    "no_calibration": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.75,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.75,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.75,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 60
+      },
+      "correction_success": {
+        "value": 0.5,
+        "n": 40
+      },
+      "coverage": {
+        "value": 0.75,
+        "n": 80
+      },
+      "em": {
+        "value": 0.75,
+        "n": 80
+      },
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.75,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0.25,
+        "n": 80
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 40
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 40
+      },
+      "latency_s": {
+        "value": 0.368155,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.2125,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 9.705152,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.1414,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 60
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    },
+    "no_contrastive": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.75,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.75,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.75,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 60
+      },
+      "correction_success": {
+        "value": 0.5,
+        "n": 40
+      },
+      "coverage": {
+        "value": 0.75,
+        "n": 80
+      },
+      "em": {
+        "value": 0.75,
+        "n": 80
+      },
+      "expanded": {
+        "value": 1,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.75,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0.25,
+        "n": 80
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 40
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 40
+      },
+      "latency_s": {
+        "value": 0.371576,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.2125,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 9.642896,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.143046,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 60
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    }
+  },
+  "en_multi": {
+    "M0": {
+      "n": 80,
+      "accuracy": {
+        "value": 0,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 1,
+        "n": 1
+      },
+      "coverage": {
+        "value": 0.0125,
+        "n": 80
+      },
+      "em": {
+        "value": 0,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.0,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0.9875,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.177666,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.0125,
+        "n": 80
+      }
+    },
+    "M1": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.0125,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 0.025,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.0875,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.05,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.941176,
+        "n": 17
+      },
+      "coverage": {
+        "value": 0.2125,
+        "n": 80
+      },
+      "em": {
+        "value": 0.0125,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.051488,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0.7875,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.312834,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.0125,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.49375,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 0.5125,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 7.323326,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 1,
+        "n": 17
+      },
+      "wrong_assertion": {
+        "value": 0.2,
+        "n": 80
+      }
+    },
+    "M2": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.05,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 0.0125,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 0.125,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.0625,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.809524,
+        "n": 21
+      },
+      "coverage": {
+        "value": 0.2625,
+        "n": 80
+      },
+      "em": {
+        "value": 0.05,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.086905,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0.7375,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.305066,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.05,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.49375,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 0.50625,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 12.884161,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 1,
+        "n": 21
+      },
+      "wrong_assertion": {
+        "value": 0.2125,
+        "n": 80
+      }
+    },
+    "M3": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.35,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 1.0,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.50625,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.65,
+        "n": 80
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 0.35,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.795238,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.333147,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.35,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 12.68588,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.124054,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.65,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.65,
+        "n": 80
+      }
+    },
+    "M4": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.35,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 1.0,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.50625,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.65,
+        "n": 80
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 0.35,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.795238,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.261155,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.35,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 13.049911,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.068471,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.65,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.65,
+        "n": 80
+      }
+    },
+    "M5": {
+      "n": 80,
+      "accuracy": {
+        "value": 1,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 1.0,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 1.0,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 80
+      },
+      "correction_success": {
+        "value": 1,
+        "n": 79
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "f1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 79
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 79
+      },
+      "latency_s": {
+        "value": 0.275162,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.35,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 14.534848,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.071556,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    },
+    "no_check": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.35,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 1.0,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 0.50625,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.65,
+        "n": 80
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 0.35,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.795238,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "latency_s": {
+        "value": 0.267719,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.35,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 14.165008,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.072057,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.65,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0.65,
+        "n": 80
+      }
+    },
+    "no_calibration": {
+      "n": 80,
+      "accuracy": {
+        "value": 1,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 1.0,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 1.0,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 80
+      },
+      "correction_success": {
+        "value": 1,
+        "n": 79
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "f1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 79
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 79
+      },
+      "latency_s": {
+        "value": 0.278659,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.35,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 14.527442,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.073697,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    },
+    "no_contrastive": {
+      "n": 80,
+      "accuracy": {
+        "value": 1,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 80
+      },
+      "citation_precision": {
+        "value": 1.0,
+        "n": 80
+      },
+      "citation_recall": {
+        "value": 1.0,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 80
+      },
+      "correction_success": {
+        "value": 1,
+        "n": 79
+      },
+      "coverage": {
+        "value": 1,
+        "n": 80
+      },
+      "em": {
+        "value": 1,
+        "n": 80
+      },
+      "expanded": {
+        "value": 2,
+        "n": 80
+      },
+      "f1": {
+        "value": 1.0,
+        "n": 80
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 80
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 79
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 79
+      },
+      "latency_s": {
+        "value": 0.28032,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.35,
+        "n": 80
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 80
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 80
+      },
+      "retrieval_ms": {
+        "value": 14.461158,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.07204,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    }
+  },
+  "robust": {
+    "M0": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.35,
+        "n": 80
+      },
+      "conditional_wrong_assertion": {
+        "value": 1,
+        "n": 37
+      },
+      "correct_refusal": {
+        "value": 0.466667,
+        "n": 60
+      },
+      "coverage": {
+        "value": 0.4625,
+        "n": 80
+      },
+      "em": {
+        "value": 0,
+        "n": 20
+      },
+      "f1": {
+        "value": 0.0,
+        "n": 20
+      },
+      "false_refusal": {
+        "value": 0.75,
+        "n": 20
+      },
+      "latency_s": {
+        "value": 0.207256,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0,
+        "n": 20
+      },
+      "refusal_broken": {
+        "value": 0.3,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 0.65,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 0.45,
+        "n": 20
+      },
+      "wrong_assertion": {
+        "value": 0.4625,
+        "n": 80
+      }
+    },
+    "M1": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.75,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 0,
+        "n": 20
+      },
+      "citation_precision": {
+        "value": 0.0,
+        "n": 20
+      },
+      "citation_recall": {
+        "value": 0.0,
+        "n": 20
+      },
+      "conditional_wrong_assertion": {
+        "value": null,
+        "n": 0
+      },
+      "correct_refusal": {
+        "value": 1,
+        "n": 60
+      },
+      "coverage": {
+        "value": 0,
+        "n": 80
+      },
+      "em": {
+        "value": 0,
+        "n": 20
+      },
+      "f1": {
+        "value": 0.0,
+        "n": 20
+      },
+      "false_refusal": {
+        "value": 1,
+        "n": 20
+      },
+      "latency_s": {
+        "value": 0.248535,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.0,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 0.0,
+        "n": 20
+      },
+      "refusal_broken": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 1,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 2.173296,
+        "n": 80
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    },
+    "M2": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.6625,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 0.05,
+        "n": 20
+      },
+      "citation_precision": {
+        "value": 0.1,
+        "n": 20
+      },
+      "citation_recall": {
+        "value": 0.05,
+        "n": 20
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.9,
+        "n": 10
+      },
+      "correct_refusal": {
+        "value": 0.866667,
+        "n": 60
+      },
+      "coverage": {
+        "value": 0.125,
+        "n": 80
+      },
+      "em": {
+        "value": 0.05,
+        "n": 20
+      },
+      "f1": {
+        "value": 0.083333,
+        "n": 20
+      },
+      "false_refusal": {
+        "value": 0.9,
+        "n": 20
+      },
+      "latency_s": {
+        "value": 0.311998,
+        "n": 80
+      },
+      "raw_em": {
+        "value": 0.05,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.475,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 0.525,
+        "n": 20
+      },
+      "refusal_broken": {
+        "value": 0.9,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 0.85,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 0.85,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 45.41135,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 1,
+        "n": 10
+      },
+      "wrong_assertion": {
+        "value": 0.1125,
+        "n": 80
+      }
+    },
+    "M3": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.7875,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 20
+      },
+      "citation_precision": {
+        "value": 0.9,
+        "n": 20
+      },
+      "citation_recall": {
+        "value": 0.45,
+        "n": 20
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.85,
+        "n": 20
+      },
+      "correct_refusal": {
+        "value": 1,
+        "n": 60
+      },
+      "coverage": {
+        "value": 0.25,
+        "n": 80
+      },
+      "em": {
+        "value": 0.15,
+        "n": 20
+      },
+      "expanded": {
+        "value": 4.15,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.7,
+        "n": 20
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 20
+      },
+      "latency_s": {
+        "value": 0.138488,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 20
+      },
+      "raw_em": {
+        "value": 0.15,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 20
+      },
+      "refusal_broken": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 1,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 55.684756,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.082744,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.85,
+        "n": 20
+      },
+      "wrong_assertion": {
+        "value": 0.2125,
+        "n": 80
+      }
+    },
+    "M4": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.7875,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 20
+      },
+      "citation_precision": {
+        "value": 0.9,
+        "n": 20
+      },
+      "citation_recall": {
+        "value": 0.45,
+        "n": 20
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.85,
+        "n": 20
+      },
+      "correct_refusal": {
+        "value": 1,
+        "n": 60
+      },
+      "coverage": {
+        "value": 0.25,
+        "n": 80
+      },
+      "em": {
+        "value": 0.15,
+        "n": 20
+      },
+      "expanded": {
+        "value": 5.975,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.7,
+        "n": 20
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 20
+      },
+      "latency_s": {
+        "value": 0.106273,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 20
+      },
+      "raw_em": {
+        "value": 0.15,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 20
+      },
+      "refusal_broken": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 1,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 41.369182,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.067254,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.85,
+        "n": 20
+      },
+      "wrong_assertion": {
+        "value": 0.2125,
+        "n": 80
+      }
+    },
+    "M5": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.975,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 20
+      },
+      "citation_precision": {
+        "value": 0.9,
+        "n": 20
+      },
+      "citation_recall": {
+        "value": 0.9,
+        "n": 20
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 18
+      },
+      "correct_refusal": {
+        "value": 1,
+        "n": 60
+      },
+      "correction_success": {
+        "value": 0.9,
+        "n": 20
+      },
+      "coverage": {
+        "value": 0.225,
+        "n": 80
+      },
+      "em": {
+        "value": 0.9,
+        "n": 20
+      },
+      "expanded": {
+        "value": 16.3375,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.9,
+        "n": 20
+      },
+      "false_refusal": {
+        "value": 0.1,
+        "n": 20
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 20
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 20
+      },
+      "latency_s": {
+        "value": 0.128443,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 20
+      },
+      "raw_em": {
+        "value": 0.15,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 20
+      },
+      "refusal_broken": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 1,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 56.381793,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.102249,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 18
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    },
+    "no_check": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.7875,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 20
+      },
+      "citation_precision": {
+        "value": 0.9,
+        "n": 20
+      },
+      "citation_recall": {
+        "value": 0.45,
+        "n": 20
+      },
+      "conditional_wrong_assertion": {
+        "value": 0.85,
+        "n": 20
+      },
+      "correct_refusal": {
+        "value": 1,
+        "n": 60
+      },
+      "coverage": {
+        "value": 0.25,
+        "n": 80
+      },
+      "em": {
+        "value": 0.15,
+        "n": 20
+      },
+      "expanded": {
+        "value": 16.3375,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.7,
+        "n": 20
+      },
+      "false_refusal": {
+        "value": 0,
+        "n": 20
+      },
+      "latency_s": {
+        "value": 0.119684,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 20
+      },
+      "raw_em": {
+        "value": 0.15,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 20
+      },
+      "refusal_broken": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 1,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 55.637708,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.104044,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0.85,
+        "n": 20
+      },
+      "wrong_assertion": {
+        "value": 0.2125,
+        "n": 80
+      }
+    },
+    "no_calibration": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.975,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 20
+      },
+      "citation_precision": {
+        "value": 0.9,
+        "n": 20
+      },
+      "citation_recall": {
+        "value": 0.9,
+        "n": 20
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 18
+      },
+      "correct_refusal": {
+        "value": 1,
+        "n": 60
+      },
+      "correction_success": {
+        "value": 0.9,
+        "n": 20
+      },
+      "coverage": {
+        "value": 0.225,
+        "n": 80
+      },
+      "em": {
+        "value": 0.9,
+        "n": 20
+      },
+      "expanded": {
+        "value": 16.3375,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.9,
+        "n": 20
+      },
+      "false_refusal": {
+        "value": 0.1,
+        "n": 20
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 20
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 20
+      },
+      "latency_s": {
+        "value": 0.12769,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 20
+      },
+      "raw_em": {
+        "value": 0.15,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 20
+      },
+      "refusal_broken": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 1,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 55.336527,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.103233,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 18
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    },
+    "no_contrastive": {
+      "n": 80,
+      "accuracy": {
+        "value": 0.975,
+        "n": 80
+      },
+      "chain@5": {
+        "value": 1,
+        "n": 20
+      },
+      "citation_precision": {
+        "value": 0.9,
+        "n": 20
+      },
+      "citation_recall": {
+        "value": 0.9,
+        "n": 20
+      },
+      "conditional_wrong_assertion": {
+        "value": 0,
+        "n": 18
+      },
+      "correct_refusal": {
+        "value": 1,
+        "n": 60
+      },
+      "correction_success": {
+        "value": 0.9,
+        "n": 20
+      },
+      "coverage": {
+        "value": 0.225,
+        "n": 80
+      },
+      "em": {
+        "value": 0.9,
+        "n": 20
+      },
+      "expanded": {
+        "value": 16.35,
+        "n": 80
+      },
+      "f1": {
+        "value": 0.9,
+        "n": 20
+      },
+      "false_refusal": {
+        "value": 0.1,
+        "n": 20
+      },
+      "fault_precision": {
+        "value": 1,
+        "n": 20
+      },
+      "fault_recall": {
+        "value": 1,
+        "n": 20
+      },
+      "latency_s": {
+        "value": 0.128156,
+        "n": 80
+      },
+      "path_match": {
+        "value": 1,
+        "n": 20
+      },
+      "raw_em": {
+        "value": 0.15,
+        "n": 20
+      },
+      "recall@1": {
+        "value": 0.5,
+        "n": 20
+      },
+      "recall@5": {
+        "value": 1.0,
+        "n": 20
+      },
+      "refusal_broken": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_conflict": {
+        "value": 1,
+        "n": 20
+      },
+      "refusal_missing": {
+        "value": 1,
+        "n": 20
+      },
+      "retrieval_ms": {
+        "value": 55.311087,
+        "n": 80
+      },
+      "search_ms": {
+        "value": 0.09986,
+        "n": 80
+      },
+      "unsupported_proxy": {
+        "value": 0,
+        "n": 18
+      },
+      "wrong_assertion": {
+        "value": 0,
+        "n": 80
+      }
+    }
+  }
+}
