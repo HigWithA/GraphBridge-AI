@@ -1,25 +1,15 @@
 <!doctype html>
 <html lang="zh-CN">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GraphBridge AI · 环境检查</title>
-<style>
-body{background:#f4f7f6;color:#112f32;font:16px/1.65 system-ui;margin:0}
-main{width:min(90%,640px);margin:12vh auto}small{letter-spacing:.14em;color:#07685d;font-weight:700}
-h1{font-size:clamp(32px,6vw,54px);letter-spacing:-.05em;margin:.2em 0}
-dl{background:white;padding:0 24px;border:1px solid #dae3de;border-radius:14px;margin:32px 0 20px}
-div{display:flex;justify-content:space-between;padding:20px 0;flex-wrap:wrap;gap:8px}
-div+div{border-top:1px solid #dae3de}dd{margin:0;color:#07685d;font-weight:600}
-button{background:#08675c;color:white;border:0;padding:10px 20px;font:inherit;border-radius:8px;cursor:pointer}
-a{color:#075b54;margin-left:18px}
-</style>
-<main>
-<small>GRAPHBRIDGE AI　/　V0.5.0</small>
-<h1>本地环境检查</h1>
-<p>检查后端连接和 Ollama 模型列表。此操作不会加载模型或生成回答。</p>
-<dl aria-live="polite"><div><dt>FastAPI</dt><dd id="api">等待检查</dd></div>
-<div><dt>Ollama</dt><dd id="model">等待检查</dd></div></dl>
-<button>重新检查</button><a href="/docs">接口文档 ↗</a>
-</main>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>GraphBridge AI · 智能问答</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<aside id="side"></aside><div id="shade"></div>
+<section id="work"><header id="bar"></header><main id="page"></main></section>
+<div id="toast" role="status"></div>
 <script type="module" src="/assets/main.js"></script>
-</html>
+</body></html>

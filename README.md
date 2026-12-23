@@ -6,7 +6,15 @@ Multi-Hop Retrieval-Augmented Reasoning and Hallucination Mitigation for Low-Res
 
 研究问题是，当孟加拉语问题所需的证据分散在不同语言的文档中时，图搜索与证据校验能否在保持作答覆盖率的同时减少无依据的回答？
 
-当前版本 v0.5.0 提供本地环境检查页、FastAPI 接口、模型探测和自动测试。支持闭卷、单语检索和跨语言混合检索三种问答模式。M3 现支持行政区划知识图谱与多跳路径搜索。详见[研究设计](docs/research.md)和[开发计划](docs/roadmap.md)。
+v0.6.0 提供问答、路径回放、模式对比、实验分析和设置。界面默认 M5，支持切换 M0–M5。详见[研究设计](docs/research.md)和[开发计划](docs/roadmap.md)。
+
+### 工作台使用说明
+
+- 更新后运行 `npm --prefix frontend run build` 并重启 run.py。浏览器缓存旧页面时强制刷新。
+- Geo 支持英、孟两种语言的项目地名问答。XQuAD 仅 M0–M2。中英文切换只改变界面语言。E5 权重仍需独立安装。
+- 图谱显示真实搜索出队记录，可拖动、缩放和导出 SVG。实体搜索显示基础图谱邻接关系，最多 12 条。没有可回放记录时使用示例问题发起检索。
+- 对比页在浏览器依次提交各模式，下载 JSON 可查看完整记录。实验页读取已保存的汇总，不运行新实验。图表旁的 SVG 可用于论文。
+- 问答记录按浏览器和来源存储，最多保留 30 个会话，包含证据与校验草稿。每题独立发给后端。设置中可清空历史。停止操作会终止页面接收，模型进程可能继续完成当前计算。
 
 ## M4 学习排序与 M5 证据校验
 
@@ -51,7 +59,7 @@ Multi-Hop Retrieval-Augmented Reasoning and Hallucination Mitigation for Low-Res
 .venv/bin/python run.py
 ```
 
-浏览器打开 [环境检查](http://127.0.0.1:8000/) 或 [API 文档](http://127.0.0.1:8000/docs)。仅监听本机。启动 Ollama 后点击“重新检查”。页面只查询模型列表，生成能力需单独验证。
+浏览器打开 [问答工作台](http://127.0.0.1:8000/) 或 [API 文档](http://127.0.0.1:8000/docs)。仅监听本机。点击顶部模型状态可刷新连接。服务离线时可勾选“仅检索”。点击示例后按 Enter 发送，点击回答下方路径查看搜索轨迹。
 
 ## 新环境安装
 
@@ -81,7 +89,7 @@ npm --prefix frontend ci
 
 | 路径 | 用途 |
 | --- | --- |
-| backend、frontend | FastAPI 与 TypeScript 环境检查页 |
+| backend、frontend | FastAPI 与 TypeScript 工作台 |
 | src/generation | 本地模型连接检查 |
 | src/retrieval、graph、calibration、verification | 预留的检索、搜索、校准和证据校验模块 |
 | data、experiments、results | 数据说明、实验协议、结果记录 |

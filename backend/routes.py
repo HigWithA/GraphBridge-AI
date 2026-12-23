@@ -21,6 +21,7 @@ class Request(BaseModel):
     k: int = Field(5, ge=1, le=10)
     encoder: Literal["concept", "e5"] = "concept"
     aliases: bool = True
+    model: str | None = Field(None, max_length=150)
     algorithm: Literal["bfs", "dijkstra", "astar"] = "astar"
     budget: int = Field(32, ge=1, le=256)
 
@@ -38,6 +39,15 @@ def attempt(fn, **kwargs):
         raise HTTPException(503, detail=str(exc)) from exc
 
 
+def options(req: Request, generate=True):
+    params = req.model_dump(exclude={"model"})
+    if generate and req.model:
+        if req.model != ollama.MODEL and req.model not in attempt(ollama.models):
+            raise HTTPException(422, detail="Unknown local model")
+        params["client"] = ollama.OllamaClient(model=req.model)
+    return params
+
+
 @router.get("/models")
 def models():
     return {"models": attempt(ollama.models), "default": ollama.MODEL}
@@ -45,19 +55,20 @@ def models():
 
 @router.post("/retrieve")
 def retrieve(req: Request):
-    return attempt(run, **req.model_dump(), retrieve_only=True)
+    return attempt(run, **options(req, False), retrieve_only=True)
 
 
 @router.post("/chat")
 def chat(req: Request):
-    return attempt(run, **req.model_dump())
+    return attempt(run, **options(req))
 
 
 @router.post("/chat/stream")
 def stream(req: Request):
+    params = options(req)
     def lines():
         try:
-            for event in events(**req.model_dump()):
+            for event in events(**params):
                 yield json.dumps(event, ensure_ascii=False)+"\n"
         except ERRORS as exc:
             yield json.dumps({"error": str(exc)})+"\n"
