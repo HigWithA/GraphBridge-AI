@@ -55,14 +55,14 @@ export function drawGraph(page:HTMLElement,initial:Graph|undefined,q:string,t:T)
     }
     const height=Math.max(292,Math.max(...counts)*83+46)
     const xy=(n:NodeInfo)=>coords.get(key(n))!
-    let art=`<svg xmlns="http://www.w3.org/2000/svg" width="${780*zoom}" height="${height*zoom}" viewBox="0 0 780 ${height}" font-family="system-ui"><defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#58ac97"/></marker></defs>`
+    let art=`<svg xmlns="http://www.w3.org/2000/svg" width="${780*zoom}" height="${height*zoom}" viewBox="0 0 780 ${height}" font-family="system-ui"><defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#87a6f9"/></marker></defs>`
     for(const e of edges){
       const [x,y]=xy(e.source),[u,v]=xy(e.target)
-      art+=`<path d="M${x+97} ${y} C${x+140} ${y} ${u-140} ${v} ${u-99} ${v}" fill="none" stroke="#58ac97" stroke-width="2" marker-end="url(#tip)"><title>${esc(e.doc)}</title></path>`
+      art+=`<path d="M${x+97} ${y} C${x+140} ${y} ${u-140} ${v} ${u-99} ${v}" fill="none" stroke="#87a6f9" stroke-width="2" marker-end="url(#tip)"><title>${esc(e.doc)}</title></path>`
     }
     for(const [id,n] of nodes){
       const [x,y]=xy(n),active=chosen.has(id)||(!neighbors&&last&&key(last.node)===id)
-      art+=`<g data-node="${esc(id)}" transform="translate(${x},${y})" style="cursor:grab" tabindex="0"><rect x="-96" y="-29" width="192" height="58" rx="14" fill="${active?'#087968':'#e6f3ee'}" stroke="#77b8a8"/><text text-anchor="middle" fill="${active?'white':'#115246'}"><tspan font-size="10" letter-spacing="1.5" x="0" y="-7">${esc(n.type.toUpperCase())}</tspan><tspan font-size="${Math.min(14,168/n.name.length)}" font-weight="600" x="0" y="14">${esc(n.name)}</tspan></text></g>`
+      art+=`<g data-node="${esc(id)}" transform="translate(${x},${y})" style="cursor:grab" tabindex="0"><rect x="-96" y="-29" width="192" height="58" rx="14" fill="${active?'#3964FE':'#edf3ff'}" stroke="#a8bfff"/><text text-anchor="middle" fill="${active?'white':'#18387d'}"><tspan font-size="10" letter-spacing="1.5" x="0" y="-7">${esc(n.type.toUpperCase())}</tspan><tspan font-size="${Math.min(14,168/n.name.length)}" font-weight="600" x="0" y="14">${esc(n.name)}</tspan></text></g>`
     }
     canvas.innerHTML=nodes.size?art+'</svg>':`<p>${t('没有可展示的节点','No nodes to show')}</p>`
     get('play').textContent=timer?t('暂停','Pause'):t('播放','Play')
@@ -136,7 +136,7 @@ export function charts(page:HTMLElement,t:T){
     const diagrams:string[]=[]
     function bars(title:string,rows:[string,number][],max=1,unit='%'){
       const n=diagrams.length
-      diagrams.push(`<svg xmlns="http://www.w3.org/2000/svg" width="640" height="${88+rows.length*38}" font-family="system-ui" fill="#173832"><rect width="100%" height="100%" fill="white"/><text x="20" y="30" font-size="18">${esc(title)}</text>${rows.map(([label,value],i)=>`<g transform="translate(20,${65+38*i})"><text>${esc(label)}</text><rect x="150" y="-12" width="350" height="12" fill="#edf4f1"/><rect x="150" y="-12" width="${350*value/max}" height="12" fill="#087565"/><text x="520">${(unit==='%'?value*100:value).toFixed(2)}${unit}</text></g>`).join('')}<text x="20" y="${70+38*rows.length}" font-size="12">GraphBridge AI · v0.6.0 · ${n===4?'Dev variants':'Development set'}</text></svg>`)
+      diagrams.push(`<svg xmlns="http://www.w3.org/2000/svg" width="640" height="${88+rows.length*38}" font-family="system-ui" fill="#202b45"><rect width="100%" height="100%" fill="white"/><text x="20" y="30" font-size="18">${esc(title)}</text>${rows.map(([label,value],i)=>`<g transform="translate(20,${65+38*i})"><text>${esc(label)}</text><rect x="150" y="-12" width="350" height="12" fill="#e9effb"/><rect x="150" y="-12" width="${350*value/max}" height="12" fill="#3964FE"/><text x="520">${(unit==='%'?value*100:value).toFixed(2)}${unit}</text></g>`).join('')}<text x="20" y="${70+38*rows.length}" font-size="12">GraphBridge AI · v0.6.0 · ${n===4?'Dev variants':'Development set'}</text></svg>`)
       return `<section class="panel"><div class="row"><h3>${title}</h3><span class="spacer"></span><button class="plot-save" data-save="${n}">↓ SVG</button></div>${rows.map(([name,n])=>`<div class="metric" title="${esc(name)} · ${n}"><span>${esc(name)}</span><meter min="0" max="${max}" value="${n}"></meter><b>${(unit==='%'?n*100:n).toFixed(2)}${unit}</b></div>`).join('')}</section>`
     }
     const models=['M1','M2','M3','M4','M5']

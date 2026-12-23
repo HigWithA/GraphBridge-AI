@@ -13,9 +13,9 @@ const paths:Record<string,string>={
  box:'M3 7 12 2l9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10',clock:'M2 12a10 10 0 1 0 20 0a10 10 0 1 0-20 0M12 6v6l4 2'
 }
 export const icon=(k:string)=>'<svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>'
-export const logo='<svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#087969"/><path d="M7 23 14 12l8 12 7-12M7 23Q18 6 29 12" fill="none" stroke="#b0f1da" stroke-width="1.7"/>'+[[7,23],[14,12],[22,24],[29,12]].map(([x,y])=>'<circle fill="white" cx="'+x+'" cy="'+y+'" r="2.6"/>').join('')+'</svg>'
+export const logo='<svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><rect width="36" height="36" rx="18" fill="#3964FE"/><path d="M7 23 14 12l8 12 7-12M7 23Q18 6 29 12" fill="none" stroke="#dbe6ff" stroke-width="1.7"/>'+[[7,23],[14,12],[22,24],[29,12]].map(([x,y])=>'<circle fill="white" cx="'+x+'" cy="'+y+'" r="2.6"/>').join('')+'</svg>'
 export function landscape(){
-  let svg='<svg class="land" aria-hidden="true" viewBox="0 0 480 176"><defs><linearGradient id="ink"><stop stop-color="#23a18c" stop-opacity="0"/><stop offset=".52" stop-color="#21a38a"/><stop offset=".9" stop-color="#16796b"/><stop offset="1" stop-color="#39a793" stop-opacity="0"/></linearGradient></defs>'
+  let svg='<svg class="land" aria-hidden="true" viewBox="0 0 480 176"><defs><linearGradient id="ink"><stop stop-color="#3964FE" stop-opacity="0"/><stop offset=".52" stop-color="#3964FE"/><stop offset=".9" stop-color="#3964FE"/><stop offset="1" stop-color="#3964FE" stop-opacity="0"/></linearGradient></defs>'
   for(let i=0;i<35;i++){
     svg+='<path d="M0 '+(98+i*1.3)+' C110 '+(14+3.2*i)+' 161 '+(206-i*2.2)+' 270 '+(92+i*1.75)+' S403 '+(29+3.8*i)+' 480 '+(70+2*i)+'" fill="none" stroke="url(#ink)" opacity=".42" stroke-width=".75"/>'
   }
