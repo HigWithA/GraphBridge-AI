@@ -8,6 +8,10 @@ Multi-Hop Retrieval-Augmented Reasoning and Hallucination Mitigation for Low-Res
 
 v0.6.0 提供问答、路径回放、模式对比、实验分析和设置。界面默认 M5，支持切换 M0–M5。详见[研究设计](docs/research.md)和[开发计划](docs/roadmap.md)。
 
+### Apple Silicon GPU 实验
+
+在项目根目录执行 `sh scripts/gpu.sh`，自动完成 GPU 检查、开发集测速、正式生成和汇总。仅测速可执行 `sh scripts/gpu.sh --check`。详见[运行协议](experiments/README.md)。原始 CPU 推理代码归档在 `cpu-inference` 分支。
+
 ### 工作台使用说明
 
 - 更新后运行 `npm --prefix frontend run build` 并重启 run.py。浏览器缓存旧页面时强制刷新。
